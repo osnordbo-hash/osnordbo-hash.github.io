@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Andie Loui</title>
+<meta name="description" content="Andie Loui – producer, musician and composer. Debut album Another Bad Idea out on CrazyPop Records.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#061538;--deep2:#0b2257;--cobalt:#1f56d6;--ice:#e8f1ff;--frost:#b9cdf0;--cyan:#8fd3ff;--line:#22407e}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{background:var(--deep);color:var(--ice);font:500 18px/1.65 "Instrument Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+.demo{background:#000;color:#d7e3f7;font-size:13px;text-align:center;padding:7px 14px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:14px clamp(20px,5vw,64px);font-weight:600;font-size:15px}
+nav .mark{font:800 20px "Bricolage Grotesque",sans-serif;letter-spacing:-.01em;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+nav div{display:flex;gap:24px}
+nav div a{text-decoration:none;opacity:.92;display:inline-flex;align-items:center;min-height:44px}
+nav a:hover{color:var(--cyan)}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:clamp(28px,5vw,72px);padding:clamp(20px,4vw,48px) clamp(20px,5vw,64px) clamp(60px,8vw,110px);max-width:1280px;margin:0 auto}
+h1{font:800 clamp(64px,10.5vw,150px)/.86 "Bricolage Grotesque",sans-serif;letter-spacing:-.035em;color:#fff}
+h1 span{display:block;color:var(--cyan)}
+.tag{margin-top:24px;font-size:clamp(19px,2vw,22px);font-weight:600;color:var(--frost)}
+.new{margin-top:22px;font-size:18px;color:var(--ice);max-width:34ch}
+.new b{color:#fff}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border-radius:999px;font-weight:700;font-size:18px;text-decoration:none;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-main{background:var(--ice);color:var(--deep)}
+.btn-ghost{border:2px solid var(--frost);color:#fff}
+.portrait{position:relative;justify-self:end;width:100%;max-width:560px}
+.portrait img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;display:block;border-radius:2px}
+.portrait::after{content:"";position:absolute;inset:18px -18px -18px 18px;border:2px solid var(--cobalt);z-index:-1}
+section{padding:clamp(70px,9vw,120px) clamp(20px,5vw,64px)}
+.wrap{max-width:1100px;margin:0 auto}
+h2{font:800 clamp(40px,5.4vw,68px)/1 "Bricolage Grotesque",sans-serif;letter-spacing:-.025em;margin-bottom:34px;color:#fff}
+#konserter{background:var(--deep2);padding-top:clamp(56px,7vw,90px);padding-bottom:clamp(56px,7vw,90px)}
+.gig{display:grid;grid-template-columns:110px 1fr auto;gap:22px;align-items:center;padding:22px 0;border-top:1px solid var(--line)}
+.gig:last-child{border-bottom:1px solid var(--line)}
+.gig-hidden{display:none}
+.gig-date b{display:block;font:800 44px/1 "Bricolage Grotesque",sans-serif;color:#fff}
+.gig-date span{color:var(--cyan);font-weight:700;text-transform:capitalize}
+.gig-where b{display:block;font-size:21px;color:#fff}
+.gig-where span,.gig-where small,.gig-dist{display:block;color:var(--frost);font-size:15px;font-style:normal}
+.gig-near{background:rgba(143,211,255,.07)}
+.gig-act{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:flex-end}
+.gig-act a,.gig-act button{background:none;border:0;color:var(--ice);font:700 15px "Instrument Sans",sans-serif;cursor:pointer;text-decoration:underline;text-decoration-color:var(--line);text-decoration-thickness:2px;text-underline-offset:5px;min-height:44px;display:inline-flex;align-items:center}
+.gig-act .gig-main{background:var(--ice);color:var(--deep);border-radius:999px;padding:0 20px;text-decoration:none}
+.gig-tools{display:flex;gap:16px;align-items:center;margin:-10px 0 26px}
+.gig-tools button{background:none;border:2px solid var(--frost);color:#fff;border-radius:999px;padding:0 18px;min-height:44px;font:700 15px "Instrument Sans",sans-serif;cursor:pointer}
+#gigEmpty{color:var(--frost);font-size:19px;padding:26px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+#gigMap{height:340px;border-radius:10px;margin-top:30px}
+#gigMap .leaflet-tile-pane{filter:grayscale(1) invert(.92) hue-rotate(190deg) contrast(.9)}
+#konserter{--gig-accent:#8fd3ff}
+.demo-note{margin-top:30px;border:1px dashed var(--frost);border-radius:10px;padding:18px 20px;background:rgba(143,211,255,.06);font-size:16px;color:var(--ice);max-width:720px}
+.demo-note b{color:var(--cyan)}
+.listen iframe{width:100%;height:452px;border:0;border-radius:12px;display:block}
+.about{background:var(--ice);color:var(--deep)}
+.about .wrap{max-width:900px}
+.lead{font:700 clamp(30px,4.2vw,52px)/1.12 "Bricolage Grotesque",sans-serif;letter-spacing:-.02em;color:var(--deep)}
+.lead::before{content:"“";display:block;font-size:1.6em;line-height:.6;color:var(--cobalt);margin-bottom:10px}
+.cols{margin-top:46px;display:grid;grid-template-columns:1fr 1fr;gap:28px 48px;color:#1b2a4d}
+.rel{max-width:960px;display:grid;grid-template-columns:repeat(3,1fr);gap:36px 26px}
+.rel a{text-decoration:none;display:block}
+.rel img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;display:block;border-radius:2px;transition:transform .25s}
+.rel a:hover img{transform:scale(1.03)}
+.rel b{display:block;margin-top:12px;font-weight:700;font-size:17px;color:#fff}
+.rel span{color:var(--frost);font-size:15px}
+.rel .big{grid-column:span 2;grid-row:span 2}
+.rel .big b{font-size:22px}
+.tv{margin-top:44px;padding-top:26px;border-top:1px solid var(--line);color:var(--frost);max-width:70ch}
+.tv a{display:inline-block;padding:11px 0;color:#fff;text-decoration-color:var(--cyan);text-underline-offset:4px}
+.contact{background:var(--cobalt)}
+.contact .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:36px;align-items:flex-end}
+.contact h2{margin-bottom:14px}
+.mail{font:700 clamp(24px,3.4vw,40px)/1.15 "Bricolage Grotesque",sans-serif;color:#fff;text-decoration-color:var(--ice);text-underline-offset:6px;word-break:break-all;display:inline-block;padding:8px 0}
+.social{display:flex;gap:24px;font-weight:700;color:#fff}
+.social a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:6px;text-decoration-thickness:2px}
+footer{padding:28px clamp(20px,5vw,64px);color:var(--frost);font-size:14px;text-align:center}
+.bar{display:none}
+@media (max-width:860px){
+ .hero{grid-template-columns:1fr;padding-top:8px}
+ .portrait{order:-1;justify-self:start;max-width:520px;width:calc(100% - 18px)}
+ .cols{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+ nav div{gap:16px;font-size:14px}
+ nav div a:nth-child(3){display:none}
+ .gig{grid-template-columns:64px 1fr;gap:14px}.gig-act{grid-column:1/-1;justify-content:flex-start}.gig-date b{font-size:34px}
+ .rel{grid-template-columns:repeat(2,1fr);gap:26px 16px}
+ .listen iframe{height:380px}
+ .bar.vis{transform:none}
+ .bar{transform:translateY(110%);transition:transform .25s;display:flex;position:fixed;left:0;right:0;bottom:0;z-index:9;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(6,21,56,.97);border-top:1px solid var(--line)}
+ .bar a{flex:1;justify-content:center}
+ body{padding-bottom:76px}
+}
+@media (max-width:420px){nav .mark{display:none}nav{justify-content:center}}
+</style>
+</head>
+<body>
+<div class="demo">Demo</div>
+<nav><a class="mark" href="#">Andie Loui</a><div><a href="#konserter">Shows</a><a href="#listen">Listen</a><a href="#about">About</a><a href="#contact">Booking</a></div></nav>
+
+<header class="hero">
+  <div>
+    <h1>Andie <span>Loui</span></h1>
+    <p class="tag">Pop · Alternative · Indie</p>
+    <p class="new">Debut album <b>Another Bad Idea</b> – out on CrazyPop Records.</p>
+    <div class="cta">
+      <a class="btn btn-main" href="https://open.spotify.com/artist/3Q1N75yC4VKg4KwGFMkTZD" target="_blank" rel="noopener">Listen on Spotify</a>
+      <a class="btn btn-ghost" href="#contact">Booking</a>
+    </div>
+  </div>
+  <div class="portrait"><img src="img/portrett.jpg" alt="Andie Loui" width="640" height="640"></div>
+</header>
+
+<section id="konserter" data-lang="en">
+  <div class="wrap">
+    <h2>Shows</h2>
+    <div class="gig-tools"><button id="locateBtn" type="button" hidden>Find the show nearest you</button><span id="locateMsg"></span></div>
+    <div id="gigList"></div>
+    <p id="gigEmpty" hidden>No upcoming shows right now.</p>
+    <button id="gigMore" type="button" class="btn btn-ghost" hidden style="margin-top:22px;background:none;cursor:pointer"></button>
+    <div id="gigMap" hidden></div>
+    <p class="demo-note"><b>Slik funker konsertlista:</b> du fyller inn én rad per konsert i et regneark (dato, sted, by og billettlenke). Så dukker konserten opp her av seg selv, med billettknapp, kart, «legg til i kalender» og «finn nærmeste konsert». Gamle konserter forsvinner automatisk.</p>
+  </div>
+</section>
+
+<section class="listen" id="listen">
+  <div class="wrap">
+    <h2>Listen</h2>
+    <iframe src="https://open.spotify.com/embed/album/6ihZgLiDOX28OJShRYsgLv?utm_source=generator&amp;theme=0" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" title="Another Bad Idea – Andie Loui på Spotify"></iframe>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <p class="lead">Another Bad Idea is an intense and emotional album about losing yourself, or perhaps finding yourself in your own chaos?</p>
+    <div class="cols">
+      <p>Behind the artist name Andie Loui we find Andréa Louise Horstad, a producer, musician, and composer working across pop, jazz, and film music. In recent years, she has produced music for other artists, as well as composed for film and television, including the Norwegian TV series POWERPLAY. With Andie Loui, she steps forward with her own solo project, a project in which she has given herself full artistic freedom to explore the unpredictable and unfiltered.</p>
+      <p>Andie Loui moves fluidly through pop, alternative, and indie, combining energetic live recordings, electronic textures, and unconventional production choices. Quirky ’90s-inspired synths, distorted organs, and untraditional organic elements give the album a physical and present feel. Andie Loui’s vocal performances range from intimate and fragile to raw and all-encompassing.</p>
+    </div>
+  </div>
+</section>
+
+<section id="releases">
+  <div class="wrap">
+    <h2>Releases</h2>
+    <div class="rel">
+      <a class="big" href="https://open.spotify.com/album/6ihZgLiDOX28OJShRYsgLv" target="_blank" rel="noopener"><img src="img/another-bad-idea.jpg" alt="Another Bad Idea" width="640" height="640"><b>Another Bad Idea</b><span>Album · 2026</span></a>
+      <a href="https://open.spotify.com/album/4iMnOgZABTYIMo59uNsZRv" target="_blank" rel="noopener"><img src="img/someone-else.jpg" alt="Someone Else" width="640" height="640" loading="lazy"><b>Someone Else</b><span>Single · 2026</span></a>
+      <a href="https://open.spotify.com/album/3mUO8RXdeC4LWirolRaPSZ" target="_blank" rel="noopener"><img src="img/has-he-ever.jpg" alt="Has He Ever" width="640" height="640" loading="lazy"><b>Has He Ever</b><span>Single · 2025</span></a>
+    </div>
+    <p class="tv">Film &amp; TV: music for the series Makta – <a href="https://open.spotify.com/album/1ToqRnGTllEwUO83kUpzBs" target="_blank" rel="noopener">MAKTA EP 1-6</a> (2023) and <a href="https://open.spotify.com/album/7zCEZtcrX3uHDu7Re31Qic" target="_blank" rel="noopener">MAKTA EP 7-12</a> (2024).</p>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Booking &amp; contact</h2>
+      <a class="mail" href="mailto:andreahorstad@hotmail.com">andreahorstad@hotmail.com</a>
+    </div>
+    <div class="social">
+      <a href="https://open.spotify.com/artist/3Q1N75yC4VKg4KwGFMkTZD" target="_blank" rel="noopener">Spotify</a>
+      <a href="https://instagram.com/andie.loui" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/andieloui" target="_blank" rel="noopener">Facebook</a>
+    </div>
+  </div>
+</section>
+
+<footer>© Andie Loui</footer>
+
+<div class="bar"><a class="btn btn-main" href="https://open.spotify.com/artist/3Q1N75yC4VKg4KwGFMkTZD" target="_blank" rel="noopener">Listen</a><a class="btn btn-ghost" href="#contact">Booking</a></div>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="konserter.js"></script>
+<script>(function(){var b=document.querySelector('.bar'),h=document.querySelector('.hero');addEventListener('scroll',function(){b.classList.toggle('vis',scrollY>h.offsetHeight-80)},{passive:true})})()</script>
+</body>
+</html>
