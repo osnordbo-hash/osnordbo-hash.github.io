@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ploy Thaimat Reepia – Trondheimsveien 161, Oslo</title>
+<meta name="description" content="Ploy Thaimat Reepia, Trondheimsveien 161, 0570 Oslo. Kvalitetsmat fra thailand, laget med de beste råvarene. Bestill på Wolt eller ring 922 42 641.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0e3a2c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#0e3a2c; --green-2:#15503d; --chili:#c9311c; --chili-2:#e0452d; --lime:#cfe36b;
+  --plate:#f1f1f1; --paper:#fbfbf8; --ink:#13201b; --muted:#56635d;
+  --display:"Bricolage Grotesque",system-ui,sans-serif; --body:"Figtree",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.demo{background:#000;color:#ddd;font-size:13px;text-align:center;padding:7px 14px}
+
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);background:var(--green);color:#fff;min-height:min(86vh,760px)}
+.hero-txt{display:flex;flex-direction:column;padding:22px clamp(20px,4.5vw,64px) clamp(40px,7vh,80px)}
+.bar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;font-weight:600;font-size:17px;color:#d9e6df}
+.bar a{text-decoration:none;color:#fff;display:inline-block;padding:11px 0;min-height:44px}
+.hero-in{margin:auto 0;padding-top:40px}
+h1{font:800 clamp(52px,7.4vw,112px)/.9 var(--display);margin:0;letter-spacing:-.03em}
+h1 .r{display:block;color:var(--lime)}
+.lede{font:500 clamp(21px,2.2vw,27px)/1.4 var(--body);margin:26px 0 0;max-width:24ch;color:#eef4f0}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;text-decoration:none;font-weight:700;font-size:18px;padding:13px 26px;border-radius:999px;transition:background .15s,transform .15s}
+.btn:active{transform:translateY(1px)}
+.btn-chili{background:var(--chili);color:#fff}
+.btn-chili:hover{background:var(--chili-2)}
+.btn-line{border:2px solid rgba(255,255,255,.6);color:#fff}
+.btn-line:hover{background:rgba(255,255,255,.1)}
+.status{display:inline-flex;align-items:center;gap:9px;margin-top:22px;font-size:17px;color:#d9e6df}
+.status i{width:10px;height:10px;border-radius:50%;background:#8a9a93}
+.status.on i{background:var(--lime);box-shadow:0 0 0 4px rgba(207,227,107,.25)}
+.hero-img{position:relative;background:var(--plate);overflow:hidden}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+
+section{padding:clamp(56px,8vw,104px) clamp(20px,5vw,64px)}
+.wrap{max-width:1180px;margin:0 auto}
+h2{font:800 clamp(36px,5vw,58px)/1 var(--display);margin:0 0 14px;letter-spacing:-.025em}
+.intro{font-size:20px;color:var(--muted);margin:0 0 38px;max-width:50ch}
+
+.starters{background:var(--plate)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px) clamp(16px,2.4vw,32px)}
+.dish{margin:0}
+.dish img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:14px}
+.dish figcaption{margin-top:12px;font:700 21px/1.25 var(--display);display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.tag{font:600 14px/1 var(--body);background:var(--green);color:#fff;padding:5px 9px;border-radius:999px}
+
+.menu{background:var(--green);color:#fff}
+.menu .intro{color:#cfe0d7}
+.cats{display:flex;flex-wrap:wrap;gap:12px;list-style:none;margin:0;padding:0}
+.cats li{font:600 clamp(20px,2.2vw,26px)/1 var(--display);padding:16px 22px;border:2px solid rgba(207,227,107,.55);border-radius:999px}
+.menu .btn{margin-top:40px}
+
+.info .wrap{display:grid;grid-template-columns:1fr 1.3fr;gap:clamp(30px,6vw,80px);align-items:start}
+.big{font:700 clamp(24px,2.7vw,32px)/1.3 var(--display);margin:0 0 12px}
+.big a{text-decoration:none;border-bottom:3px solid var(--chili);display:inline-block;min-height:44px;padding-top:4px}
+.hours{margin:26px 0 0;border-collapse:collapse;font-size:18px}
+.hours caption{text-align:left;font-weight:700;margin-bottom:6px}
+.hours td{padding:5px 22px 5px 0}
+.hours tr.today td{font-weight:700;color:var(--chili)}
+.note{color:var(--muted);font-size:17px;margin:16px 0 0;max-width:38ch}
+.map{aspect-ratio:16/11;overflow:hidden;border-radius:14px;background:var(--plate)}
+.map iframe{width:100%;height:100%;border:0;display:block}
+
+footer{background:var(--ink);color:#c8d2cd;padding:26px clamp(20px,5vw,64px) 30px;font-size:15px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.sticky{display:none}
+@media(max-width:900px){
+  .hero{grid-template-columns:1fr;min-height:0}
+  .hero-img{order:-1;aspect-ratio:16/10}
+  .hero-in{padding-top:28px}
+  .grid{grid-template-columns:1fr 1fr}
+  .info .wrap{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+  .hero-txt .btns{display:none}
+  .grid{grid-template-columns:1fr}
+  .sticky{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;box-shadow:0 8px 30px rgba(0,0,0,.35)}
+  body{padding-bottom:84px}
+}
+</style>
+</head>
+<body>
+<div class="demo">Demo</div>
+
+<header class="hero">
+  <div class="hero-txt">
+    <div class="bar"><span>Trondheimsveien 161, Oslo</span><a href="tel:+4792242641">922 42 641</a></div>
+    <div class="hero-in">
+      <h1>Ploy Thaimat <span class="r">Reepia</span></h1>
+      <p class="lede">Kvalitetsmat fra thailand, laget med de beste råvarene</p>
+      <div class="btns">
+        <a class="btn btn-chili" href="https://wolt.com/nb/nor/oslo/restaurant/ploy-thaimat-reepia">Bestill på Wolt</a>
+        <a class="btn btn-line" href="tel:+4792242641">Ring 922 42 641</a>
+      </div>
+      <p class="status" id="status"><i></i><span>Levering på Wolt</span></p>
+    </div>
+  </div>
+  <div class="hero-img"><img src="img/01.jpg" alt="Thailandske retter fra Ploy Thaimat Reepia, sett ovenfra"></div>
+</header>
+
+<section class="starters">
+  <div class="wrap">
+    <h2>Forretter</h2>
+    <p class="intro">Noen av forrettene på menyen.</p>
+    <div class="grid">
+      <figure class="dish"><img src="img/03.jpg" alt="Moo Ping" loading="lazy"><figcaption>Moo Ping (3 Stk) <span class="tag">Populært</span></figcaption></figure>
+      <figure class="dish"><img src="img/06.jpg" alt="Vårruller" loading="lazy"><figcaption>Vårruller (3 Stk) <span class="tag">Populært</span></figcaption></figure>
+      <figure class="dish"><img src="img/05.jpg" alt="Kai Satay" loading="lazy"><figcaption>Kai Satay (3 Stk)</figcaption></figure>
+      <figure class="dish"><img src="img/02.jpg" alt="Shrimp Tempura" loading="lazy"><figcaption>Shrimp Tempura (3 Stk.)</figcaption></figure>
+      <figure class="dish"><img src="img/04.jpg" alt="Thai omelett" loading="lazy"><figcaption>Thai omelett</figcaption></figure>
+      <figure class="dish"><img src="img/07.jpg" alt="Innbakt kylling" loading="lazy"><figcaption>Innbakt kylling</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="menu">
+  <div class="wrap">
+    <h2>Meny</h2>
+    <p class="intro">Hele menyen med priser finner du på Wolt.</p>
+    <ul class="cats">
+      <li>Forretter</li><li>Varme Retter</li><li>Supper</li><li>Stekt Ris &amp; Nudler</li><li>Wok</li><li>Salat</li><li>Dessert</li><li>Drikke</li>
+    </ul>
+    <a class="btn btn-chili" href="https://wolt.com/nb/nor/oslo/restaurant/ploy-thaimat-reepia">Se menyen på Wolt</a>
+  </div>
+</section>
+
+<section class="info">
+  <div class="wrap">
+    <div>
+      <h2>Finn oss</h2>
+      <p class="big">Trondheimsveien 161<br>0570 Oslo</p>
+      <p class="big"><a href="tel:+4792242641">922 42 641</a></p>
+      <table class="hours" id="hours">
+        <caption>Levering på Wolt</caption>
+        <tr data-d="1"><td>Mandag</td><td>16:00–20:30</td></tr>
+        <tr data-d="2"><td>Tirsdag</td><td>13:00–20:30</td></tr>
+        <tr data-d="3"><td>Onsdag</td><td>13:00–20:30</td></tr>
+        <tr data-d="4"><td>Torsdag</td><td>13:00–20:30</td></tr>
+        <tr data-d="5"><td>Fredag</td><td>13:00–20:30</td></tr>
+        <tr data-d="6"><td>Lørdag</td><td>13:00–20:30</td></tr>
+        <tr data-d="0"><td>Søndag</td><td>13:00–20:30</td></tr>
+      </table>
+      <p class="note">Her kan dere legge inn åpningstidene i lokalet.</p>
+    </div>
+    <div class="map"><iframe title="Kart: Trondheimsveien 161, Oslo" loading="lazy" src="https://www.google.com/maps?q=Trondheimsveien+161,+0570+Oslo&output=embed"></iframe></div>
+  </div>
+</section>
+
+<footer><span>Ploy Thaimat Reepia · Trondheimsveien 161, 0570 Oslo</span><span>Nielsen Gunchaanun Thaimat · org.nr. 831 000 392</span></footer>
+<a class="btn btn-chili sticky" href="https://wolt.com/nb/nor/oslo/restaurant/ploy-thaimat-reepia">Bestill på Wolt</a>
+<script>
+(function(){
+  var H={1:[16,0],2:[13,0],3:[13,0],4:[13,0],5:[13,0],6:[13,0],0:[13,0]};
+  var now=new Date(new Date().toLocaleString("en-US",{timeZone:"Europe/Oslo"}));
+  var d=now.getDay(), m=now.getHours()*60+now.getMinutes();
+  var row=document.querySelector('#hours tr[data-d="'+d+'"]'); if(row) row.className="today";
+  var open=m>=H[d][0]*60+H[d][1] && m<20*60+30;
+  var s=document.getElementById("status");
+  s.className="status"+(open?" on":"");
+  var late=m>=20*60+30, n=(d+1)%7;
+  s.querySelector("span").textContent=open?"Wolt-levering åpen nå, til 20:30":late?"Wolt-levering i morgen fra "+H[n][0]+":00":"Wolt-levering i dag fra "+H[d][0]+":00";
+})();
+</script>
+</body>
+</html>
