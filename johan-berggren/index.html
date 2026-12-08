@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Johan Berggren</title>
+<meta name="description" content="Johan Berggren – visesanger og slike ting.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Zilla+Slab:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--green:#2a3813;--deep:#1d2710;--cream:#f1e6c8;--gold:#e0a13a;--rust:#5f1a07;--ink:#1d1a12;--soft:#cfc6a8;--line:#56663a}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{background:var(--green);color:var(--cream);font:500 19px/1.55 "Zilla Slab",Georgia,serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2{font-family:"Alfa Slab One",serif;font-weight:400}
+.demo{background:#000;color:#eee;font:500 13px/1 system-ui,sans-serif;text-align:center;padding:8px}
+.wrap{max-width:1120px;margin:0 auto}
+section{padding:clamp(60px,8vw,104px) clamp(20px,5vw,40px)}
+header{padding:clamp(22px,4vw,44px) clamp(20px,5vw,40px) 0}
+h1{font-size:clamp(44px,9.4vw,122px);line-height:1.02;text-align:center;white-space:nowrap;border-top:4px double var(--cream);border-bottom:4px double var(--cream);padding:.16em 0 .12em}
+.under{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between;padding:18px 0 24px}
+.tag{font-size:clamp(21px,2.4vw,28px);font-weight:600;color:var(--gold)}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 28px;font-weight:700;font-size:20px;text-decoration:none;border:2px solid var(--cream)}
+.btn-main{background:var(--cream);color:var(--ink)}
+.hero-img{display:block;width:100%;max-width:1120px;height:auto;margin:0 auto}
+h2{font-size:clamp(36px,5.4vw,64px);line-height:1.15;margin-bottom:30px}
+#konserter{background:var(--deep);--gig-accent:#e0a13a}
+.gig{display:grid;grid-template-columns:110px 1fr auto;gap:22px;align-items:center;padding:20px 0;border-top:1px solid var(--line)}
+.gig-hidden{display:none}
+.gig-date b{display:block;font:400 42px/1.1 "Alfa Slab One",serif}
+.gig-date span{color:var(--gold);font-weight:700}
+.gig-where b{display:block;font-size:22px}
+.gig-where span,.gig-where small,.gig-dist{display:block;color:var(--soft);font-size:16px;font-style:normal}
+.gig-act{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:flex-end}
+.gig-act a,.gig-act button{background:none;border:0;color:var(--cream);font:700 16px "Zilla Slab",serif;min-height:44px;display:inline-flex;align-items:center;cursor:pointer;text-decoration:underline}
+.gig-act .gig-main{background:var(--cream);color:var(--ink);padding:0 20px;text-decoration:none}
+.gig-tools button{min-height:44px;padding:0 18px;background:none;border:2px solid var(--cream);color:var(--cream);font:700 16px "Zilla Slab",serif;margin-bottom:20px;cursor:pointer}
+#gigEmpty{font-size:21px;color:var(--soft);padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+#gigMap{height:340px;margin-top:30px}
+.demo-note{margin-top:28px;border:1px dashed var(--soft);padding:16px 20px;font-size:17px;max-width:740px}
+.videos{display:grid;grid-template-columns:repeat(2,1fr);gap:28px 24px}
+.vid{aspect-ratio:16/9;display:block;width:100%;background:#000;position:relative;overflow:hidden}
+.vid img,.vid iframe{width:100%;height:100%;object-fit:cover;display:block;border:0}
+.vid .play{position:absolute;left:14px;top:14px;background:var(--cream);color:var(--ink);font-weight:700;font-size:17px;padding:8px 18px}
+.videos p{margin-top:10px;font-size:20px;font-weight:600}
+.about{background:var(--cream);color:var(--ink)}
+.about .wrap{max-width:900px}
+blockquote{font-weight:600;font-size:clamp(28px,3.9vw,46px);line-height:1.25;color:var(--rust)}
+.about p{margin-top:28px;font-size:21px;max-width:38em}
+.records{background:var(--rust)}
+.covers{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2.4vw,30px)}
+.covers a{text-decoration:none;display:block}
+.covers img{width:100%;height:auto;display:block}
+.covers b{display:block;margin-top:10px;font-size:20px;line-height:1.2}
+.covers span{color:#e9cfae;font-size:17px}
+.players{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:36px}
+.players iframe{width:100%;height:120px;border:0}
+.more{list-style:none;margin-top:34px}
+.more li{border-top:1px solid #9a5a3e;padding:14px 0;display:flex;justify-content:space-between;gap:14px;font-size:21px;font-weight:600}
+.mail{display:inline-block;padding:10px 0;font-weight:700;font-size:clamp(24px,4.4vw,46px);overflow-wrap:anywhere;color:var(--gold)}
+.social{display:flex;flex-wrap:wrap;gap:6px 28px;margin-top:18px;font-weight:700}
+.social a{display:inline-flex;align-items:center;min-height:44px}
+footer{padding:26px 20px;text-align:center;color:var(--soft);font-size:15px;background:var(--deep)}
+@media (max-width:760px){
+ body{font-size:18px}
+ header{padding-left:16px;padding-right:16px}
+ h1{white-space:normal;font-size:17vw}
+ .under{flex-direction:column;align-items:stretch;text-align:center}
+ .cta .btn{flex:1}
+ .videos,.players{grid-template-columns:1fr}
+ .covers{grid-template-columns:repeat(2,1fr)}
+ .gig{grid-template-columns:64px 1fr}.gig-act{grid-column:1/-1;justify-content:flex-start}.gig-date b{font-size:30px}
+}
+</style>
+</head>
+<body>
+<div class="demo">Demo</div>
+<header>
+  <div class="wrap">
+    <h1>Johan Berggren</h1>
+    <div class="under">
+      <p class="tag">Visesanger og slike ting</p>
+      <div class="cta"><a class="btn btn-main" href="#lytt">Lytt</a><a class="btn" href="#booking">Booking</a></div>
+    </div>
+  </div>
+  <img class="hero-img" src="img/johan.jpg" width="1200" height="800" alt="Johan Berggren i en skinnstol foran en blå vegg">
+</header>
+
+<section id="konserter">
+  <div class="wrap">
+    <h2>Konserter</h2>
+    <div class="gig-tools"><button id="locateBtn" type="button" hidden>Finn nærmeste konsert</button><span id="locateMsg"></span></div>
+    <div id="gigList"></div>
+    <p id="gigEmpty" hidden>Ingen kommende konserter akkurat nå.</p>
+    <button id="gigMore" type="button" class="btn" hidden></button>
+    <div id="gigMap" hidden></div>
+    <p class="demo-note"><b>Slik funker konsertlista:</b> du fyller inn én rad per konsert i et regneark (dato, sted, by og billettlenke). Så dukker konserten opp her av seg selv, med billettknapp, kart og «legg til i kalender». Gamle konserter forsvinner automatisk.</p>
+  </div>
+</section>
+
+<section id="lytt">
+  <div class="wrap">
+    <h2>Se og hør</h2>
+    <div class="videos">
+      <div><a class="vid" data-id="DwPCRvTprzA" href="https://www.youtube.com/watch?v=DwPCRvTprzA"><img src="img/v-ilden.jpg" alt="" loading="lazy"><span class="play">Spill av</span></a><p>Se ilden lyse</p></div>
+      <div><a class="vid" data-id="pdaGKkqHXHc" href="https://www.youtube.com/watch?v=pdaGKkqHXHc"><img src="img/v-gravplass.jpg" alt="" loading="lazy"><span class="play">Spill av</span></a><p>Gravplassvals (live fra studio)</p></div>
+      <div><a class="vid" data-id="Y7tmrFwVT4M" href="https://www.youtube.com/watch?v=Y7tmrFwVT4M"><img src="img/v-fjol.jpg" alt="" loading="lazy"><span class="play">Spill av</span></a><p>Fjøl etter fjøl (Live @ Vulkan)</p></div>
+      <div><a class="vid" data-id="KTDahAvxsro" href="https://www.youtube.com/watch?v=KTDahAvxsro"><img src="img/v-live.jpg" alt="" loading="lazy"><span class="play">Spill av</span></a><p>Johan Berggren @ Levende Live</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="about">
+  <div class="wrap">
+    <blockquote>Med køntrisjel og fire kritikerroste album i baklomma har Johan Berggren etablert seg som en av de mest markante stemmene innenfor sjangeren.</blockquote>
+    <p>Gjennombruddet kom med Lilyhamericana (2020) der han ble omtalt som “Arven etter Prøysen” og “Lillehammers svar på Bjella”. I 2023 kom Takk for det meste og kritikerne kalte det hans beste verk så langt - fullt av treffsikre tekster som sparker fra seg der det trengs.</p>
+  </div>
+</section>
+
+<section class="records">
+  <div class="wrap">
+    <h2>Plater</h2>
+    <ul class="covers">
+      <li><a href="https://johanberggren.bandcamp.com/album/ei-hytte-foran-loven"><img src="img/ei-hytte.jpg" width="800" height="800" alt="Ei hytte foran loven" loading="lazy"><b>Ei hytte foran loven</b><span>Album · 2021</span></a></li>
+      <li><a href="https://johanberggren.bandcamp.com/album/lilyhamericana"><img src="img/lilyhamericana.jpg" width="800" height="800" alt="Lilyhamericana" loading="lazy"><b>Lilyhamericana</b><span>Album · 2020</span></a></li>
+      <li><a href="https://johanberggren.bandcamp.com/"><img src="img/valgt.jpg" width="800" height="800" alt="Valgt det sjøl" loading="lazy"><b>Valgt det sjøl</b><span>Låt · 2020</span></a></li>
+    </ul>
+    <div class="players">
+      <iframe title="Ei hytte foran loven på Bandcamp" loading="lazy" src="https://bandcamp.com/EmbeddedPlayer/album=258290343/size=large/bgcol=ffffff/linkcol=5f1a07/tracklist=false/artwork=small/transparent=true/"></iframe>
+      <iframe title="Lilyhamericana på Bandcamp" loading="lazy" src="https://bandcamp.com/EmbeddedPlayer/album=2783121478/size=large/bgcol=ffffff/linkcol=5f1a07/tracklist=false/artwork=small/transparent=true/"></iframe>
+    </div>
+    <ul class="more">
+      <li><a href="https://music.apple.com/no/album/takk-for-det-meste/1708578488" style="min-height:44px;display:inline-flex;align-items:center">Takk for det meste</a><span>2023</span></li>
+      <li><span>For Now I'm Good Right Here</span><span>2018</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="booking">
+  <div class="wrap">
+    <h2>Booking</h2>
+    <a class="mail" href="mailto:jbwolsen@gmail.com">jbwolsen@gmail.com</a>
+    <div class="social">
+      <a href="https://instagram.com/Jbberggren">Instagram</a>
+      <a href="https://facebook.com/johanberggrenmusic">Facebook</a>
+      <a href="https://www.youtube.com/@johanberggrenmusikk">YouTube</a>
+      <a href="https://johanberggren.bandcamp.com/">Bandcamp</a>
+    </div>
+  </div>
+</section>
+<footer>© Johan Berggren</footer>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="konserter.js"></script>
+<script>document.querySelectorAll('.vid').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+a.dataset.id+'?autoplay=1';f.allow='autoplay; encrypted-media; fullscreen';f.title='Video';var d=document.createElement('div');d.className='vid';d.appendChild(f);a.replaceWith(d)})})</script>
+</body>
+</html>
