@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>André Borgen</title>
+<meta name="description" content="André Borgen – lofi/bedroom-pop veteran based in Oslo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Figtree:wght@500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d0c09;--panel:#171510;--ink:#f7f3e6;--soft:#cfc9b4;--yellow:#f6d83a;--pink:#ee5fa7;--green:#2f6b2a;--line:#37332a}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:500 18px/1.6 Figtree,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+h1,h2{font-family:"Bricolage Grotesque",Impact,sans-serif;font-weight:800;letter-spacing:-.02em}
+.demo{background:#000;color:#eee;font-size:13px;line-height:1;text-align:center;padding:8px}
+.wrap{max-width:1080px;margin:0 auto}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;align-items:end;gap:40px;max-width:1240px;margin:0 auto;padding:48px clamp(20px,5vw,56px) 0}
+h1{font-size:clamp(70px,11vw,160px);line-height:.88;color:var(--yellow)}
+.tag{font-weight:800;font-size:clamp(20px,2.2vw,28px);margin-top:22px;line-height:1.35;color:var(--ink)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 56px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border:2px solid var(--ink);font-weight:800;text-decoration:none;border-radius:999px}
+.main{background:var(--pink);border-color:var(--pink);color:#1a0612}
+.hero img{width:100%;max-width:535px;height:auto;display:block;justify-self:end}
+section{padding:clamp(60px,8vw,100px) clamp(20px,5vw,56px)}
+h2{font-size:clamp(44px,7vw,84px);line-height:1;margin-bottom:28px}
+#konserter{background:var(--panel);--gig-accent:#ee5fa7}
+.gig{display:grid;grid-template-columns:100px 1fr auto;gap:20px;align-items:center;padding:20px 0;border-top:1px solid var(--line)}
+.gig-hidden{display:none}
+.gig-date b{display:block;font-size:34px}
+.gig-where b{display:block}.gig-where span,.gig-where small,.gig-dist{display:block;color:var(--soft);font-size:15px}
+.gig-act{display:flex;flex-wrap:wrap;gap:16px}
+.gig-act a,.gig-act button,.gig-tools button{background:none;border:0;color:var(--ink);font:800 15px Figtree,sans-serif;min-height:44px;display:inline-flex;align-items:center;cursor:pointer}
+#gigEmpty{color:var(--soft);padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+#gigMap{height:340px;margin-top:30px}
+.demo-note{margin-top:26px;border:1px dashed var(--soft);padding:16px 20px;font-size:16px;max-width:720px}
+.player{width:100%;height:380px;border:0;border-radius:12px;display:block}
+.more{margin-top:22px;font-weight:800}
+.more a{display:inline-flex;align-items:center;min-height:44px;margin-right:24px}
+.about{background:var(--yellow);color:#17140a}
+.about .wrap{max-width:900px}
+blockquote{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(34px,5.6vw,68px);line-height:1.08;letter-spacing:-.02em}
+.about p{margin-top:26px;font-weight:600}
+.covers{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2.4vw,30px)}
+.covers a{text-decoration:none;display:block}
+.covers img{width:100%;height:auto;display:block}
+.covers b{display:block;margin-top:10px;line-height:1.25}
+.covers span{color:var(--soft);font-size:15px}
+#booking{background:var(--pink);color:#1a0612}
+.mail{display:inline-block;padding:10px 0;font-weight:800;font-size:clamp(20px,4.4vw,44px);overflow-wrap:anywhere}
+.social{display:flex;flex-wrap:wrap;gap:6px 28px;margin-top:14px;font-weight:800}
+.social a{display:inline-flex;align-items:center;min-height:44px}
+footer{padding:26px;text-align:center;color:var(--soft);font-size:14px}
+@media (max-width:820px){
+ .hero{grid-template-columns:1fr;gap:0;padding:0}
+ .hero img{order:-1;max-width:none;width:100%;max-height:70vh;object-fit:cover;object-position:60% 55%}
+ .hero>div{padding:24px 20px 0}
+ h1{font-size:21vw}
+ .cta .btn{flex:1}
+ .covers{grid-template-columns:repeat(2,1fr)}
+ .gig{grid-template-columns:64px 1fr}.gig-act{grid-column:1/-1}
+}
+</style>
+</head>
+<body>
+<div class="demo">Demo</div>
+<header class="hero">
+ <div>
+  <h1>André Borgen</h1>
+  <p class="tag">Musician from Oslo.</p>
+  <div class="cta"><a class="btn main" href="https://open.spotify.com/artist/23KquXAefl5xaypmA3U8tI">Listen</a><a class="btn" href="#booking">Booking</a></div>
+ </div>
+ <img src="img/andre.jpg" alt="André Borgen" width="535" height="640">
+</header>
+<section id="konserter" data-lang="en"><div class="wrap">
+ <h2>Shows</h2>
+ <div class="gig-tools"><button id="locateBtn" type="button" hidden>Find the show nearest you</button><span id="locateMsg"></span></div>
+ <div id="gigList"></div>
+ <p id="gigEmpty" hidden>No upcoming shows right now.</p>
+ <button id="gigMore" type="button" class="btn" hidden></button>
+ <div id="gigMap" hidden></div>
+ <p class="demo-note"><b>Slik funker konsertlista:</b> du fyller inn én rad per konsert i et regneark (dato, sted, by og billettlenke). Så dukker konserten opp her av seg selv, med billettknapp, kart og «legg til i kalender». Gamle konserter forsvinner automatisk.</p>
+</div></section>
+<section id="listen"><div class="wrap">
+ <h2>Listen</h2>
+ <iframe class="player" title="André Borgen on Spotify" loading="lazy" allow="encrypted-media; fullscreen" src="https://open.spotify.com/embed/artist/23KquXAefl5xaypmA3U8tI?theme=0"></iframe>
+ <p class="more"><a href="https://andreborgen.bandcamp.com/">Bandcamp</a><a href="https://soundcloud.com/andreborgen">SoundCloud</a></p>
+</div></section>
+<section class="about"><div class="wrap">
+ <blockquote>Lofi/bedroom-pop veteran based in Oslo.</blockquote>
+ <p>The album Forested (2023) is out on LP/CD on Sheep Chase Records.</p>
+</div></section>
+<section><div class="wrap">
+ <h2>Releases</h2>
+ <ul class="covers">
+<li><a href="https://open.spotify.com/album/6TGz7E41u33oHspp8CnM9L"><img src="img/forested.jpg" width="640" height="640" alt="Forested cover" loading="lazy"><b>Forested</b><span>2023</span></a></li>
+<li><a href="https://open.spotify.com/album/5b8xpbmEDhD6bbaowksp5d"><img src="img/isnt-gonna-stop.jpg" width="640" height="640" alt="Isn't Gonna Stop cover" loading="lazy"><b>Isn't Gonna Stop</b><span>EP, 2023</span></a></li>
+<li><a href="https://open.spotify.com/album/1I3ZybVRIRrGpjNgQX8IP0"><img src="img/brugata.jpg" width="640" height="640" alt="Brugata cover" loading="lazy"><b>Brugata</b><span>2022</span></a></li>
+<li><a href="https://open.spotify.com/album/0RO1BM28fB6x6NztAE6sqR"><img src="img/hands-and-feet.jpg" width="640" height="640" alt="Hands and Feet cover" loading="lazy"><b>Hands and Feet</b><span>2018</span></a></li>
+<li><a href="https://open.spotify.com/album/0R1Xa3tHtYMDxLX4eXugSw"><img src="img/how.jpg" width="640" height="640" alt="How cover" loading="lazy"><b>How</b><span>2018</span></a></li>
+<li><a href="https://open.spotify.com/album/1f8dWLWjm5GUkFD7062Y64"><img src="img/staying-old.jpg" width="640" height="640" alt="Staying Old cover" loading="lazy"><b>Staying Old</b><span>2009</span></a></li>
+</ul>
+</div></section>
+<section id="booking"><div class="wrap">
+ <h2>Booking</h2>
+ <a class="mail" href="mailto:andreborgen@gmail.com">andreborgen@gmail.com</a>
+ <div class="social"><a href="https://open.spotify.com/artist/23KquXAefl5xaypmA3U8tI">Spotify</a><a href="https://andreborgen.bandcamp.com/">Bandcamp</a><a href="https://instagram.com/andborgen/">Instagram</a><a href="https://facebook.com/borgenandre">Facebook</a></div>
+</div></section>
+<footer>© André Borgen</footer>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="konserter.js"></script>
+</body>
+</html>
