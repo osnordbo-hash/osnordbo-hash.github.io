@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Birken Lunch – Thorvald Meyers gate 33B, Oslo</title>
+<meta name="description" content="Birken Lunch tilbyr hjemmelaget mat på løkka siden 1994.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#12303b;--bg:#eaf4fb;--paper:#ffffff;--accent:#c4511a;--accent-d:#a83f0f;--line:#c9dbe8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:500;font-size:18px;line-height:1.55;color:var(--ink);background:var(--bg);padding-bottom:84px}
+a{color:inherit}
+.demo{background:var(--ink);color:#fff;text-align:center;font-weight:700;font-size:15px;letter-spacing:.04em;padding:6px 0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.hero{display:grid;grid-template-columns:1fr;gap:0}
+.hero-img{aspect-ratio:16/10;background:url(img/01.jpg) center/cover no-repeat}
+.hero-txt{padding:32px 20px 40px;max-width:1120px;margin:0 auto}
+.hero h1{font-weight:800;font-size:clamp(44px,9vw,92px);line-height:.95;letter-spacing:-.02em}
+.hero p.lead{font-size:clamp(20px,2.6vw,26px);font-weight:500;margin-top:18px;max-width:30ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:999px;background:var(--accent);color:#fff;font-weight:700;font-size:18px;text-decoration:none}
+.btn:hover{background:var(--accent-d)}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font-weight:800;font-size:clamp(30px,5vw,44px);line-height:1.05;letter-spacing:-.01em;margin-bottom:22px}
+.cats{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px;list-style:none}
+.cats li{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:8px 18px;font-weight:700;font-size:17px}
+.menu-h{font-size:22px;font-weight:700;margin-bottom:8px}
+.menu{list-style:none;background:var(--paper);border-radius:18px;padding:6px 24px;max-width:640px}
+.menu li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-weight:600}
+.menu li:last-child{border-bottom:0}
+.menu span:last-child{white-space:nowrap}
+.note{margin-top:14px;font-size:16px;max-width:640px}
+.info{display:grid;gap:28px}
+.info dt{font-weight:800;font-size:15px;margin-bottom:2px;color:var(--accent-d)}
+.info dd{font-size:20px;font-weight:600}
+.info a{text-underline-offset:3px}
+footer{padding:28px 0 40px;font-size:15px;border-top:1px solid var(--line)}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--paper);border-top:1px solid var(--line);padding:12px 16px;display:flex;justify-content:center;z-index:10}
+.bar .btn{width:100%;max-width:520px}
+@media(min-width:900px){
+ .hero{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:center;max-width:1160px;margin:0 auto;padding:24px 20px 0;gap:40px}
+ .hero-img{order:2;aspect-ratio:16/11;border-radius:22px}
+ .hero-txt{order:1;padding:20px 0}
+ .info{grid-template-columns:1fr 1fr}
+ body{padding-bottom:0}.bar{display:none}
+}
+@media(prefers-reduced-motion:no-preference){.hero-txt>*{animation:up .6s both}.hero-txt p{animation-delay:.1s}.hero-txt .cta{animation-delay:.2s}}
+@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="demo">Demo</div>
+<header class="hero">
+  <div class="hero-img" role="img" aria-label="Retter fra Birken Lunch: gyros, salat, potetbåter og pita"></div>
+  <div class="hero-txt">
+    <h1>Birken Lunch</h1>
+    <p class="lead">Hjemmelaget mat på løkka siden 1994.</p>
+    <div class="cta">
+      <a class="btn" href="https://wolt.com/en/nor/oslo/restaurant/birken-lunch">Bestill på Wolt</a>
+      <a class="btn ghost" href="#meny">Se menyen</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="meny"><div class="wrap">
+  <h2>Meny</h2>
+  <ul class="cats">
+    <li>Just Munching</li><li>Gyros</li><li>Birken Boller</li><li>Falaffel</li><li>Gresk middag</li><li>Burger</li><li>Tilbehør</li><li>Drikke</li>
+  </ul>
+  <p class="menu-h">Just Munching</p>
+  <ul class="menu">
+    <li><span>Chicken Tikka</span><span>150 kr</span></li>
+    <li><span>Shishkebab</span><span>150 kr</span></li>
+    <li><span>samosa m/ Kjøtt</span><span>59 kr</span></li>
+    <li><span>Samosa m/ Potet</span><span>50 kr</span></li>
+    <li><span>Gresk Salat</span><span>119 kr</span></li>
+    <li><span>Loaded Fries</span><span>140 kr</span></li>
+    <li><span>Fried Spicy Chicken Wings</span><span>140 kr</span></li>
+    <li><span>Båtpoteter</span><span>70 kr</span></li>
+  </ul>
+  <p class="note">Hele menyen med priser ligger på Wolt.</p>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Finn oss</h2>
+  <dl class="info">
+    <div><dt>Adresse</dt><dd><a href="https://maps.google.com/?q=Birken+Lunch,Thorvald+Meyers+gate+33B,0555+Oslo">Thorvald Meyers gate 33B<br>0555 Oslo</a></dd></div>
+    <div><dt>Åpningstider</dt><dd>Her kan dere skrive åpningstidene.</dd></div>
+    <div><dt>Telefon</dt><dd>Her kan dere skrive telefonnummeret.</dd></div>
+  </dl>
+</div></section>
+</main>
+<footer><div class="wrap">Birken Lunch AS · Thorvald Meyers gate 33B, 0555 Oslo</div></footer>
+<div class="bar"><a class="btn" href="https://wolt.com/en/nor/oslo/restaurant/birken-lunch">Bestill på Wolt</a></div>
+</body>
+</html>
