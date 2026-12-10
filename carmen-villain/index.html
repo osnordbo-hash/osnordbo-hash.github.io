@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Carmen Villain</title>
+<meta name="description" content="Carmen Villain – spacious, immersive music that is both intimate in details, yet vast in scope.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600;700&family=Syne:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ebebe8;--paper:#f6f6f4;--ink:#141414;--soft:#4d4d4a;--line:#c9c9c4;--blue:#1d3a8f;--dark:#121417;--darkink:#eeeeea;--darksoft:#b6b8bd}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:500 18px/1.65 "Hanken Grotesk",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+h1,h2{font-family:Syne,"Hanken Grotesk",sans-serif;font-weight:700;letter-spacing:-.025em}
+.demo{background:var(--ink);color:#f2f2f2;font-size:13px;line-height:1;text-align:center;padding:8px}
+.wrap{max-width:1080px;margin:0 auto}
+.hero{display:grid;grid-template-columns:1fr minmax(0,560px);align-items:center;gap:clamp(28px,5vw,72px);max-width:1240px;margin:0 auto;padding:clamp(40px,6vw,80px) clamp(20px,5vw,56px)}
+h1{font-size:clamp(64px,9.5vw,136px);line-height:.9}
+.tag{font-size:clamp(20px,2vw,24px);margin-top:26px;max-width:30ch;line-height:1.45;color:var(--ink)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 30px;border:2px solid var(--ink);font:700 17px "Hanken Grotesk",sans-serif;text-decoration:none;border-radius:2px;background:none;color:var(--ink);cursor:pointer}
+.main{background:var(--blue);border-color:var(--blue);color:#fff}
+.hero img{width:100%;height:auto;display:block}
+section{padding:clamp(64px,8vw,110px) clamp(20px,5vw,56px)}
+h2{font-size:clamp(40px,6vw,72px);line-height:1;margin-bottom:30px}
+#konserter{background:var(--dark);color:var(--darkink);--gig-accent:#7f9cf5}
+#konserter .btn{border-color:var(--darkink);color:var(--darkink);margin-top:18px}
+.gig{display:grid;grid-template-columns:130px 1fr auto;gap:22px;align-items:center;padding:22px 0;border-top:1px solid #2e3238}
+.gig:last-child{border-bottom:1px solid #2e3238}
+.gig-hidden{display:none}
+.gig-date b{display:block;font:700 34px/1.1 Syne,sans-serif}
+.gig-date span{color:var(--darksoft);font-size:15px}
+.gig-where b{display:block;font-size:19px}
+.gig-where span,.gig-where small,.gig-dist{display:block;color:var(--darksoft);font-size:15px;font-style:normal}
+.gig-act{display:flex;flex-wrap:wrap;gap:4px 20px}
+.gig-act a,.gig-act button,.gig-tools button{background:none;border:0;color:var(--darkink);font:700 15px "Hanken Grotesk",sans-serif;min-height:44px;display:inline-flex;align-items:center;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+.gig-act .gig-main{color:#a9bcf8}
+.gig-tools{margin-bottom:8px}
+#locateMsg{color:var(--darksoft);font-size:15px;margin-left:12px}
+#gigEmpty{color:var(--darksoft);padding:22px 0;border-top:1px solid #2e3238;border-bottom:1px solid #2e3238}
+#gigMap{height:340px;margin-top:34px;filter:grayscale(.6)}
+.demo-note{margin-top:30px;border:1px dashed var(--darksoft);padding:16px 20px;font-size:16px;max-width:720px;color:var(--darkink)}
+.player{width:100%;height:400px;border:0;border-radius:12px;display:block}
+.more{margin-top:20px;font-weight:700}
+.more a{display:inline-flex;align-items:center;min-height:44px;margin-right:26px;text-underline-offset:4px}
+.about{background:var(--paper)}
+.about .wrap{max-width:920px}
+blockquote{font-family:Syne,sans-serif;font-weight:600;font-size:clamp(30px,4.6vw,56px);line-height:1.12;letter-spacing:-.02em}
+blockquote::before{content:"";display:block;width:64px;height:4px;background:var(--blue);margin-bottom:30px}
+.about p{margin-top:28px;max-width:62ch;color:var(--ink)}
+.covers{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.6vw,34px)}
+.covers a{text-decoration:none;display:block}
+.covers img{width:100%;height:auto;display:block}
+.covers b{display:block;margin-top:12px;line-height:1.3}
+.covers span{color:var(--soft);font-size:15px}
+#booking{background:var(--blue);color:#fff}
+#booking p{max-width:52ch}
+.mail{display:inline-block;padding:12px 0;font-weight:700;font-size:clamp(22px,4.2vw,46px);overflow-wrap:anywhere;text-underline-offset:6px}
+.social{display:flex;flex-wrap:wrap;gap:4px 30px;margin-top:16px;font-weight:700}
+.social a{display:inline-flex;align-items:center;min-height:44px}
+footer{padding:26px;text-align:center;color:var(--soft);font-size:14px}
+@media (max-width:820px){
+ .hero{grid-template-columns:1fr;padding:0 0 48px;gap:0}
+ .hero img{order:-1}
+ .hero>div{padding:28px 20px 0}
+ h1{font-size:19vw}
+ .cta .btn{flex:1}
+ .covers{grid-template-columns:repeat(2,1fr)}
+ .gig{grid-template-columns:86px 1fr;gap:14px}.gig-act{grid-column:1/-1}
+ .gig-date b{font-size:26px}
+ .player{height:380px}
+}
+</style>
+</head>
+<body>
+<div class="demo">Demo</div>
+<header class="hero">
+ <div>
+  <h1>Carmen Villain</h1>
+  <p class="tag">New album <a href="https://open.spotify.com/album/3ft2ciSLYU5tmxZGDVuBv3">Memoria</a> is out now.</p>
+  <div class="cta"><a class="btn main" href="https://open.spotify.com/artist/4Ps6q34DtWOueT2tJtwE5l">Listen</a><a class="btn" href="#booking">Booking</a></div>
+ </div>
+ <img src="img/carmen.jpg" alt="Carmen Villain" width="640" height="640">
+</header>
+<section id="konserter" data-lang="en"><div class="wrap">
+ <h2>Live</h2>
+ <div class="gig-tools"><button id="locateBtn" type="button" hidden>Find the show nearest you</button><span id="locateMsg"></span></div>
+ <div id="gigList"></div>
+ <p id="gigEmpty" hidden>No upcoming shows right now.</p>
+ <button id="gigMore" type="button" class="btn" hidden></button>
+ <div id="gigMap" hidden></div>
+ <p class="demo-note"><b>Slik funker konsertlista:</b> du fyller inn én rad per konsert i et regneark (dato, sted, by og billettlenke). Så dukker konserten opp her av seg selv, med billettknapp, kart og «legg til i kalender». Gamle konserter forsvinner automatisk.</p>
+</div></section>
+<section id="listen"><div class="wrap">
+ <h2>Listen</h2>
+ <iframe class="player" title="Carmen Villain on Spotify" loading="lazy" allow="encrypted-media; fullscreen" src="https://open.spotify.com/embed/artist/4Ps6q34DtWOueT2tJtwE5l?theme=0"></iframe>
+ <p class="more"><a href="https://carmenvillain.bandcamp.com/">Bandcamp</a><a href="https://open.spotify.com/artist/4Ps6q34DtWOueT2tJtwE5l">Spotify</a></p>
+</div></section>
+<section class="about"><div class="wrap">
+ <blockquote>The diverse sonic worlds Carmen Villain has built throughout her career are shaped by an endless curiosity for sound.</blockquote>
+ <p>Working somewhere between dub’s blunt rhythmic pulse, physical bass and the immersive textures of fourth world, Villain approaches composition as an act of memory and transformation, where sounds erode, repeat, and reappear in altered forms. Across acclaimed releases such as Only Love From Now On and Nutrition EP on Smalltown Supersound, Villain has developed a distinct language of spacious, immersive music that is both intimate in details, yet vast in scope.</p>
+ <p>In addition to her solo material, she also composes for contemporary dance and installations, including a residency at IRCAM Paris. Her atmospheric and bass heavy live performances have been presented at venues and festivals such as Berlin Atonal, ICA London, Dekmantel, and Mutek.</p>
+</div></section>
+<section><div class="wrap">
+ <h2>Releases</h2>
+ <ul class="covers">
+<li><a href="https://open.spotify.com/album/3ft2ciSLYU5tmxZGDVuBv3"><img src="img/memoria.jpg" width="640" height="640" alt="Memoria cover" loading="lazy"><b>Memoria</b><span>Album, 2026</span></a></li>
+<li><a href="https://open.spotify.com/album/5rPh7pAKOrcxLuNrxIDNJ4"><img src="img/blue.jpg" width="640" height="640" alt="Blue cover" loading="lazy"><b>Blue</b><span>Single, 2026</span></a></li>
+<li><a href="https://open.spotify.com/album/1bOl840hJ6oAoDWn1qNYgV"><img src="img/nutrition.jpg" width="640" height="640" alt="Nutrition EP cover" loading="lazy"><b>Nutrition EP</b><span>EP, 2024</span></a></li>
+<li><a href="https://open.spotify.com/album/51gBdOcPhuUMKlSTO5CySL"><img src="img/only-love.jpg" width="640" height="640" alt="Only Love From Now On cover" loading="lazy"><b>Only Love From Now On</b><span>Album, 2022</span></a></li>
+<li><a href="https://open.spotify.com/album/42FtyQ8FLo6zmbZzHSevq5"><img src="img/both-lines.jpg" width="640" height="640" alt="Both Lines Will Be Blue cover" loading="lazy"><b>Both Lines Will Be Blue</b><span>Album, 2019</span></a></li>
+<li><a href="https://open.spotify.com/album/7pmpDRj1uJdPsrBTDp5Esl"><img src="img/infinite-avenue.jpg" width="640" height="640" alt="Infinite Avenue cover" loading="lazy"><b>Infinite Avenue</b><span>Album, 2017</span></a></li>
+</ul>
+</div></section>
+<section id="booking"><div class="wrap">
+ <h2>Booking</h2>
+ <a class="mail" href="mailto:carmenvillain@gmail.com">carmenvillain@gmail.com</a>
+ <div class="social"><a href="https://open.spotify.com/artist/4Ps6q34DtWOueT2tJtwE5l">Spotify</a><a href="https://carmenvillain.bandcamp.com/">Bandcamp</a><a href="https://instagram.com/carmenvillain/">Instagram</a><a href="https://www.facebook.com/carmenvillain">Facebook</a></div>
+</div></section>
+<footer>© Carmen Villain</footer>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="konserter.js"></script>
+</body>
+</html>
