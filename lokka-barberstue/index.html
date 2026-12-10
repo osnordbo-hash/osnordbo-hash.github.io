@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Løkka Barberstue – Thorvald Meyers gate 60A, Oslo</title>
+<meta name="description" content="Løkka Barberstue – frisering og barbering i Thorvald Meyers gate 60A, Grünerløkka.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Archivo:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#15171c;--ink2:#1f222a;--text:#f3f4f1;--muted:#c9ccd3;--red:#d0392f;--red-d:#b02c23;--blue:#2f5bb8;--line:#343844}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Archivo",system-ui,sans-serif;font-weight:500;font-size:18px;line-height:1.55;color:var(--text);background:var(--ink);padding-bottom:88px;overflow-x:hidden}
+a{color:inherit}
+.demo{background:var(--text);color:var(--ink);text-align:center;font-weight:700;font-size:15px;letter-spacing:.04em;padding:6px 0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.hero{padding:56px 0 48px;position:relative}
+.kicker{font-weight:600;font-size:19px;color:var(--muted)}
+.hero h1{font-family:"Big Shoulders Display",sans-serif;font-weight:900;font-size:clamp(64px,17vw,196px);line-height:.88;letter-spacing:.005em;margin:14px 0 22px;text-transform:uppercase}
+.hero h1 span{display:block;color:var(--red)}
+.addr{font-size:clamp(20px,2.4vw,24px);font-weight:600;max-width:34ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;border-radius:6px;background:var(--red);color:#fff;font-weight:700;font-size:18px;text-decoration:none}
+.btn:hover{background:var(--red-d)}
+.btn.ghost{background:transparent;border:2px solid var(--text);color:var(--text)}
+.btn.ghost:hover{background:var(--text);color:var(--ink)}
+.pole{height:22px;background:repeating-linear-gradient(-45deg,var(--red) 0 22px,var(--text) 22px 44px,var(--blue) 44px 66px,var(--text) 66px 88px);background-size:124.45px 22px;animation:roll 6s linear infinite}
+@keyframes roll{to{background-position:124.45px 0}}
+@media (prefers-reduced-motion:reduce){.pole{animation:none}html{scroll-behavior:auto}}
+section{padding:60px 0}
+h2{font-family:"Big Shoulders Display",sans-serif;font-weight:800;font-size:clamp(40px,6vw,64px);line-height:1;text-transform:uppercase;margin-bottom:24px}
+.grid{display:grid;gap:36px}
+.info{display:grid;gap:22px}
+.info dt{font-weight:700;font-size:16px;color:var(--muted);margin-bottom:2px}
+.info dd{font-size:22px;font-weight:600}
+.info a{text-underline-offset:4px}
+.ph{color:var(--muted);font-size:18px;font-weight:500;border-left:3px solid var(--line);padding-left:14px;max-width:40ch}
+.map{border:0;width:100%;aspect-ratio:4/3;border-radius:8px;filter:grayscale(.35)}
+footer{border-top:1px solid var(--line);padding:28px 0 36px;font-size:16px;color:var(--muted)}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--ink2);border-top:1px solid var(--line);padding:12px 16px;display:flex;justify-content:center;z-index:10}
+.bar .btn{width:100%;max-width:520px}
+@media(min-width:900px){
+ .hero{padding:88px 0 72px}
+ .grid{grid-template-columns:1fr 1.1fr;align-items:start;gap:56px}
+ .bar{display:none}
+ body{padding-bottom:0}
+}
+</style>
+</head>
+<body>
+<div class="demo">Demo</div>
+<header class="hero">
+ <div class="wrap">
+  <p class="kicker">Frisering og barbering på Grünerløkka</p>
+  <h1>Løkka <span>Barberstue</span></h1>
+  <p class="addr">Thorvald Meyers gate 60A, 0552 Oslo</p>
+  <div class="cta">
+   <a class="btn" href="tel:+4747736447">Ring 477 36 447</a>
+   <a class="btn ghost" href="#finn-oss">Finn veien</a>
+  </div>
+ </div>
+</header>
+<div class="pole" role="presentation"></div>
+<section id="finn-oss">
+ <div class="wrap grid">
+  <div>
+   <h2>Finn oss</h2>
+   <dl class="info">
+    <div><dt>Adresse</dt><dd><a href="https://www.google.com/maps/search/?api=1&query=Thorvald+Meyers+gate+60A,+0552+Oslo" target="_blank" rel="noopener">Thorvald Meyers gate 60A<br>0552 Oslo</a></dd></div>
+    <div><dt>Telefon</dt><dd><a href="tel:+4747736447">477 36 447</a></dd></div>
+    <div><dt>Åpningstider</dt><dd class="ph">Her kan dere legge inn åpningstidene, og gjerne priser på klipp og skjegg.</dd></div>
+   </dl>
+  </div>
+  <iframe class="map" title="Kart: Thorvald Meyers gate 60A" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Thorvald%20Meyers%20gate%2060A%2C%200552%20Oslo&z=16&output=embed"></iframe>
+ </div>
+</section>
+<footer>
+ <div class="wrap">Løkka Barberstue Dawoud · Org.nr. 938 783 047 · Thorvald Meyers gate 60A, 0552 Oslo</div>
+</footer>
+<div class="bar"><a class="btn" href="tel:+4747736447">Ring 477 36 447</a></div>
+</body>
+</html>
