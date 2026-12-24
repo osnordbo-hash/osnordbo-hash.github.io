@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Aksel Rønning Trio</title>
+<meta name="description" content="Aksel Rønning Trio – jazz trio from Oslo. Saxophone, double bass and drums.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#171a3a;--navy2:#20244d;--birch:#ecd2ab;--paper:#f7ecd9;--red:#d2392f;--mid:#44486a;--dim:#c3c6e0}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--navy);font:500 18px/1.65 "DM Sans",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif}
+.demo{background:#000;color:#f2f2f2;font-size:13px;line-height:1;text-align:center;padding:8px}
+.wrap{max-width:1120px;margin:0 auto}
+.hero{background:var(--navy);color:#fff}
+.hero-grid{margin:0 auto;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:stretch}
+.hero-in{display:flex;flex-direction:column;justify-content:center;padding:clamp(32px,6vw,84px) clamp(22px,4vw,64px)}
+.eyebrow{font-weight:700;font-size:16px;letter-spacing:.14em;text-transform:uppercase;color:var(--birch);margin-bottom:18px}
+h1{font-weight:800;font-size:clamp(50px,6.6vw,96px);line-height:.95;letter-spacing:-.035em}
+h1 span{color:var(--red);display:block}
+.tag{font-size:clamp(20px,2vw,24px);font-weight:700;margin-top:24px;color:var(--birch);line-height:1.4}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 30px;border:2px solid currentColor;font:700 19px "DM Sans",sans-serif;text-decoration:none;border-radius:6px;background:none;color:inherit;cursor:pointer}
+.main{background:var(--red);border-color:var(--red);color:#fff}
+.hero-img{display:block;width:100%;height:100%;min-height:360px;object-fit:cover;object-position:50% 40%}
+section{padding:clamp(60px,8vw,104px) clamp(20px,5vw,56px)}
+h2{font-weight:800;font-size:clamp(40px,5.6vw,68px);line-height:1;letter-spacing:-.03em;margin-bottom:30px}
+#konserter{background:var(--navy2);color:#fff;--gig-accent:#d2392f}
+#konserter .btn{margin-top:18px}
+.gig{display:grid;grid-template-columns:130px 1fr auto;gap:22px;align-items:center;padding:22px 0;border-top:1px solid #3a3f70}
+.gig:last-child{border-bottom:1px solid #3a3f70}
+.gig-hidden{display:none}
+.gig-date b{display:block;font:800 32px/1.1 "Bricolage Grotesque",sans-serif}
+.gig-date span{color:var(--dim);font-size:15px}
+.gig-where b{display:block;font-size:19px}
+.gig-where span,.gig-where small,.gig-dist{display:block;color:var(--dim);font-size:15px;font-style:normal}
+.gig-act{display:flex;flex-wrap:wrap;gap:4px 20px}
+.gig-act a,.gig-act button,.gig-tools button{background:none;border:0;color:#fff;font:700 15px "DM Sans",sans-serif;min-height:44px;display:inline-flex;align-items:center;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+.gig-act .gig-main{color:var(--birch)}
+.gig-tools{margin-bottom:8px}
+#locateMsg{color:var(--dim);font-size:15px;margin-left:12px}
+#gigEmpty{color:var(--dim);padding:22px 0;border-top:1px solid #3a3f70;border-bottom:1px solid #3a3f70;font-size:19px}
+#gigMap{height:340px;margin-top:34px;filter:grayscale(.5)}
+.demo-note{margin-top:30px;border:1px dashed var(--dim);padding:16px 20px;font-size:16px;max-width:720px;color:#fff}
+.players{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+.player{width:100%;border:0;border-radius:10px;display:block}
+.bc{height:472px}
+.sp{height:472px}
+.more{margin-top:20px;font-weight:700}
+.more a{display:inline-flex;align-items:center;min-height:44px;margin-right:26px;text-underline-offset:4px}
+#releases{background:var(--birch)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.rel{text-decoration:none;display:block}
+.rel img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
+.rel h3{font-weight:800;font-size:21px;line-height:1.2;margin-top:12px;letter-spacing:-.01em}
+.rel p{color:var(--mid);font-size:16px}
+.rel:hover h3{text-decoration:underline;text-underline-offset:4px}
+.about .wrap{max-width:900px}
+.about blockquote{font:800 clamp(26px,3.4vw,38px)/1.25 "Bricolage Grotesque",sans-serif;letter-spacing:-.02em;margin-bottom:36px}
+.facts{list-style:none;border-top:1px solid #d4bc94}
+.facts li{padding:16px 0;border-bottom:1px solid #d4bc94;display:grid;grid-template-columns:150px 1fr;gap:18px}
+.facts b{color:var(--mid)}
+#booking{background:var(--red);color:#fff}
+.mail{display:inline-block;padding:12px 0;font-weight:800;font-size:clamp(20px,5vw,46px);overflow-wrap:anywhere;text-underline-offset:6px;font-family:"Bricolage Grotesque",sans-serif}
+.social{display:flex;flex-wrap:wrap;gap:4px 30px;margin-top:16px;font-weight:700}
+.social a{display:inline-flex;align-items:center;min-height:44px}
+footer{padding:26px;text-align:center;color:var(--mid);font-size:14px}
+@media (max-width:900px){
+ .hero-grid{grid-template-columns:1fr}
+ .hero-img{order:-1;height:auto;min-height:0;aspect-ratio:3/2}
+ .hero-in{padding:28px 20px 48px}
+ h1{font-size:clamp(44px,13vw,80px)}
+ .cta .btn{flex:1}
+ .players{grid-template-columns:1fr}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+ .facts li{grid-template-columns:1fr;gap:2px}
+ .gig{grid-template-columns:86px 1fr;gap:14px}.gig-act{grid-column:1/-1}
+ .gig-date b{font-size:26px}
+}
+</style>
+</head>
+<body>
+<div class="demo">Demo</div>
+<header class="hero"><div class="hero-grid">
+ <div class="hero-in">
+  <p class="eyebrow">Jazz · Oslo</p>
+  <h1>Aksel Rønning <span>Trio</span></h1>
+  <p class="tag">New album ACCIDENTS, out 10 April 2026.</p>
+  <div class="cta"><a class="btn main" href="#listen">Listen</a><a class="btn" href="#booking">Booking</a></div>
+ </div>
+ <img class="hero-img" src="img/trio.jpg" width="1200" height="800" alt="The three members of Aksel Rønning Trio in front of a birch wood wall">
+</div></header>
+<section id="konserter" data-lang="en">
+  <div class="wrap">
+    <h2>Concerts</h2>
+    <div class="gig-tools"><button id="locateBtn" type="button" hidden>Find nearest concert</button><span id="locateMsg"></span></div>
+    <div id="gigList"></div>
+    <p id="gigEmpty" hidden>No upcoming concerts right now.</p>
+    <button id="gigMore" type="button" class="btn" hidden></button>
+    <div id="gigMap" hidden></div>
+    <p class="demo-note"><b>How the concert list works:</b> you fill in one row per concert in a spreadsheet (date, venue, city and ticket link). The concert then shows up here by itself, with a ticket button, map and “add to calendar”. Past concerts disappear automatically.</p>
+  </div>
+</section>
+<section id="listen"><div class="wrap">
+ <h2>Listen</h2>
+ <div class="players">
+  <iframe class="player bc" title="ACCIDENTS by Aksel Rønning Trio on Bandcamp" loading="lazy" src="https://bandcamp.com/EmbeddedPlayer/album=497569825/size=large/bgcol=ffffff/linkcol=d2392f/tracklist=true/artwork=small/transparent=true/"></iframe>
+  <iframe class="player sp" title="Aksel Rønning Trio on Spotify" loading="lazy" allow="encrypted-media" src="https://open.spotify.com/embed/artist/3F1BqnxAMLAur8kuRbwU1L?theme=0"></iframe>
+ </div>
+ <p class="more"><a href="https://akselronningtrio.bandcamp.com/">Bandcamp</a><a href="https://open.spotify.com/artist/3F1BqnxAMLAur8kuRbwU1L">Spotify</a></p>
+</div></section>
+<section id="releases"><div class="wrap">
+ <h2>Releases</h2>
+ <div class="grid">
+  <a class="rel" href="https://akselronningtrio.bandcamp.com/album/accidents"><img src="img/accidents.jpg" width="640" height="640" alt="Cover: ACCIDENTS" loading="lazy"><h3>ACCIDENTS</h3><p>April 2026</p></a>
+  <a class="rel" href="https://akselronningtrio.bandcamp.com/album/storm-song-spider"><img src="img/storm.jpg" width="640" height="640" alt="Cover: Storm Song / Spider" loading="lazy"><h3>Storm Song / Spider</h3><p>December 2024</p></a>
+  <a class="rel" href="https://akselronningtrio.bandcamp.com/album/arts-organized-garden"><img src="img/garden.jpg" width="640" height="640" alt="Cover: ART's Organized Garden" loading="lazy"><h3>ART's Organized Garden</h3><p>February 2023</p></a>
+  <a class="rel" href="https://akselronningtrio.bandcamp.com/album/art"><img src="img/art.jpg" width="640" height="640" alt="Cover: ART" loading="lazy"><h3>ART</h3><p>May 2021</p></a>
+ </div>
+</div></section>
+<section class="about"><div class="wrap">
+ <h2>About the trio</h2>
+ <blockquote>“The trio is a sparse ensemble but Aksel, August and Eskild of Aksel Rønning Trio have collectively worked to fill it in various ways. With lots of improvisation over simple tunes they create an interesting soundscape of mellow spontaneity.”</blockquote>
+ <ul class="facts">
+  <li><b>Based in</b><span>Oslo, Norway</span></li>
+  <li><b>Formed</b><span>2019</span></li>
+  <li><b>Line-up</b><span>Aksel Rønning (saxophone, electronics), Eskild Sveås Okkenhaug (double bass), August Glännestrand (drums)</span></li>
+  <li><b>Label</b><span>Øra Fonogram</span></li>
+ </ul>
+</div></section>
+<section id="booking"><div class="wrap">
+ <h2>Booking</h2>
+ <a class="mail" href="mailto:akselturbo@hotmail.com">akselturbo@hotmail.com</a>
+ <div class="social"><a href="https://akselronningtrio.bandcamp.com/">Bandcamp</a><a href="https://open.spotify.com/artist/3F1BqnxAMLAur8kuRbwU1L">Spotify</a><a href="https://facebook.com/akselronningtrio">Facebook</a></div>
+</div></section>
+<footer>© Aksel Rønning Trio</footer>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="konserter.js"></script>
+</body>
+</html>
