@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Refresh Mathallen – juice, smoothie og sandwich på Vulkan</title>
+<meta name="description" content="Fantastiske råvarer presset til juice og smoothie. Refresh i Mathallen Oslo, Vulkan 5.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=DM+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0f3a2c;--bg2:#154634;--mango:#ffb92e;--mango2:#ffd06b;--cream:#fff4dc;--mut:#cfe0d3;--line:#2c5f49}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--cream);font-family:'DM Sans',system-ui,sans-serif;font-weight:500;font-size:18px;line-height:1.55;padding-bottom:84px}
+a{color:inherit}
+.demo{background:var(--mango);color:#1b2b21;text-align:center;font-weight:700;font-size:15px;letter-spacing:.04em;padding:6px 0}
+header{display:flex;justify-content:space-between;align-items:center;max-width:1180px;margin:0 auto;padding:18px 22px}
+.logo{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:30px;letter-spacing:.01em;text-decoration:none}
+.logo b{color:var(--mango)}
+nav{display:flex;gap:6px}
+nav a{padding:12px 14px;text-decoration:none;font-weight:700;font-size:16px;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover{color:var(--mango)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:999px;background:var(--mango);color:#1b2b21;font-weight:700;font-size:18px;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{background:var(--mango2)}
+.btn.ghost{background:transparent;border:2px solid var(--line);color:var(--cream)}
+.btn.ghost:hover{border-color:var(--mango)}
+.hero{max-width:1180px;margin:0 auto;padding:20px 22px 64px;display:grid;grid-template-columns:1fr 1.15fr;gap:44px;align-items:center}
+.hero h1{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(46px,6.6vw,88px);line-height:1.02;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--mango)}
+.hero p.lead{font-size:21px;font-weight:600;margin:22px 0 14px;max-width:34ch}
+.status{display:inline-flex;gap:10px;align-items:center;font-weight:700;color:var(--mut);margin-bottom:26px}
+.dot{width:12px;height:12px;border-radius:50%;background:#7a8f82}
+.dot.on{background:#5fe08f;box-shadow:0 0 0 5px rgba(95,224,143,.22)}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero figure{border-radius:22px;overflow:hidden;background:#000;box-shadow:0 30px 60px rgba(0,0,0,.4)}
+.hero img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+section{max-width:1180px;margin:0 auto;padding:56px 22px}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 4px}
+.chips a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:2px solid var(--line);border-radius:999px;text-decoration:none;font-weight:700}
+.chips a:hover{border-color:var(--mango)}
+h2{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(38px,5.6vw,60px);line-height:1.04;margin-bottom:10px}
+.sub{color:var(--mut);margin-bottom:26px;max-width:60ch}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.gal img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:center;border-radius:16px;display:block}
+.menu h3{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:32px;color:var(--mango);margin:44px 0 6px;scroll-margin-top:12px}
+.menu ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+.menu li{align-items:start;align-content:start;display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.n b{font-size:20px}
+.menu li p{grid-column:1;color:var(--mut);font-size:16px;line-height:1.4}
+.pr{grid-column:2;grid-row:1/3;font-weight:700}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:28px}
+.card h3{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:28px;margin-bottom:12px}
+.hrs{list-style:none}
+.hrs li{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line)}
+.hrs li.today{color:var(--mango);font-weight:700}
+.note{color:var(--mut);font-size:15px;margin-top:12px}
+#finn-oss h2{margin-bottom:22px}
+footer{max-width:1180px;margin:0 auto;padding:30px 22px 40px;color:var(--mut);font-size:15px;border-top:1px solid var(--line)}
+.fab{position:fixed;left:0;right:0;bottom:0;padding:12px 16px;background:linear-gradient(transparent,rgba(15,58,44,.97) 40%);z-index:20;display:none}
+.fab .btn{width:100%}
+@media(max-width:860px){
+ .hero{grid-template-columns:1fr;gap:26px;padding-bottom:40px}
+ .hero figure{order:-1;border-radius:16px}
+ .gal{grid-template-columns:1fr 1fr}
+ .menu ul{grid-template-columns:1fr}
+ .info{grid-template-columns:1fr}
+ nav a:not(.btn){display:none}
+ .fab{display:block}
+ .wolt2{display:none}
+ header{padding:14px 18px}
+ section{padding:44px 18px}
+ .hero{padding-left:18px;padding-right:18px}
+}
+</style>
+</head>
+<body>
+<div class="demo">Demo</div>
+<header>
+ <a class="logo" href="#">RE<b>FRESH</b></a>
+ <nav><a href="#meny">Meny</a><a href="#finn-oss">Åpningstider</a><a class="btn" href="https://wolt.com/nb/nor/oslo/restaurant/refresh-vulkan" rel="noopener">Bestill på Wolt</a></nav>
+</header>
+<main>
+<div class="hero">
+ <div>
+  <h1>Juice &amp; <em>smoothie</em> i Mathallen</h1>
+  <p class="lead">Solmodne frukt, bær og grønnsaker som blir presset til juice og smoothie.</p>
+  <div class="status"><span class="dot" id="dot"></span><span id="st">Sjekker åpningstid…</span></div>
+  <div class="cta"><a class="btn" href="https://wolt.com/nb/nor/oslo/restaurant/refresh-vulkan" rel="noopener">Bestill på Wolt</a><a class="btn ghost" href="#meny">Se menyen</a></div>
+ </div>
+ <figure><img src="img/hero.jpg" width="1200" height="675" alt="Sandwicher, toast og salater fra Refresh Juice &amp; Salads Bar"></figure>
+</div>
+<section>
+ <div class="gal">
+  <img src="img/bloody-heaven.jpg" width="1200" height="675" loading="lazy" alt="Bloody Heaven, juice av gulrot, rødbete og appelsin">
+  <img src="img/green-glow.jpg" width="1200" height="675" loading="lazy" alt="Green Glow, juice av eple, ananas og spinat">
+  <img src="img/honolulu.jpg" width="1200" height="675" loading="lazy" alt="Honolulu, smoothie med jordbær, banan, yoghurt, appelsin og eple">
+  <img src="img/cheesy-veggie.jpg" width="1200" height="675" loading="lazy" alt="Cheesy Veggie, sandwich">
+ </div>
+</section>
+<section class="menu" id="meny">
+ <h2>Menyen</h2>
+ <p class="sub">Slik står menyen på Wolt. Priser i kroner. Hva med en sandwich eller vaffel til juice'n?</p>
+ <div class="chips"><a href="#juice">Fresh juice</a><a href="#smoothie">Smoothie</a><a href="#protein">Protein power</a><a href="#toast">Gourmet toast</a><a href="#sandwich">Surdeig sandwich</a><a href="#wraps">Wraps</a><a href="#kaffe">Iskaffe</a></div>
+<h3 id="juice">Fresh juice</h3>
+<ul>
+<li><div class="n"><b>Green Glow</b></div><p>Eple, ananas og spinat</p><div class="pr"><span class="p">94</span></div></li>
+<li><div class="n"><b>Morning Dew</b></div><p>Eple, lime, spinat og agurk</p><div class="pr"><span class="p">94</span></div></li>
+<li><div class="n"><b>Vitamin Booster</b></div><p>Gulrot, eple og grapefrukt</p><div class="pr"><span class="p">94</span></div></li>
+<li><div class="n"><b>Healthy Tonic</b></div><p>Eple, gulrot, gurkemeie, grapefrukt og ingefær</p><div class="pr"><span class="p">94</span></div></li>
+<li><div class="n"><b>Bloody Heaven</b></div><p>Gulrot, rødbete og appelsein</p><div class="pr"><span class="p">94</span></div></li>
+<li><div class="n"><b>Mr. Melon</b></div><p>Eple, appelsin, melon og mynteblader</p><div class="pr"><span class="p">86</span></div></li>
+<li><div class="n"><b>Yoga</b></div><p>Eple, appelsin, mynteblad og mandel</p><div class="pr"><span class="p">94</span></div></li>
+</ul>
+<h3 id="smoothie">Smoothie</h3>
+<ul>
+<li><div class="n"><b>Green Machine</b></div><p>Banan, eple, spinat og mynteblader</p><div class="pr"><span class="p">94</span></div></li>
+<li><div class="n"><b>Energy Fuel</b></div><p>Ingefær, spinat, agurk, eple og banan</p><div class="pr"><span class="p">94</span></div></li>
+<li><div class="n"><b>Refresh Special</b></div><p>Kiwi, eple, agurk, melon og banan</p><div class="pr"><span class="p">94</span></div></li>
+<li><div class="n"><b>Super Stamina</b></div><p>Ananas, banan, eple, mango og kokosmelk</p><div class="pr"><span class="p">94</span></div></li>
+<li><div class="n"><b>Oslo</b></div><p>Jordbær, melon, banan, eple, mynteblader og kokosmelk</p><div class="pr"><span class="p">94</span></div></li>
+<li><div class="n"><b>Honolulu</b></div><p>Jordbær, banan, yoghurt, appelsin og eple</p><div class="pr"><span class="p">94</span></div></li>
+<li><div class="n"><b>No Banana</b></div><p>Jordbær, ananas, avokado og eple</p><div class="pr"><span class="p">94</span></div></li>
+</ul>
+<h3 id="protein">Protein power</h3>
+<ul>
+<li><div class="n"><b>Choco Booster</b></div><p>Chocoprotein, acai, mandler, avokado, dadler og melk</p><div class="pr"><span class="p">99</span></div></li>
+<li><div class="n"><b>Pink Pleasure</b></div><p>Protein, banan, jordbær, granateple/lime, dadler og melk</p><div class="pr"><span class="p">99</span></div></li>
+<li><div class="n"><b>Rise and Shine</b></div><p>Protein, linfrø, banan, appelsin, yoghurt, havre, dadler og melk</p><div class="pr"><span class="p">99</span></div></li>
+</ul>
+<h3 id="toast">Gourmet toast</h3>
+<ul>
+<li><div class="n"><b>Hot Tuna 🌶</b></div><p>Tunfiskmousse, rød pesto, avokado og spinat.</p><div class="pr"><span class="p">169</span></div></li>
+<li><div class="n"><b>Brie &amp; Salami</b></div><p>Salami, fransk brie, mango chutney, soltørkede tomater og spinat.</p><div class="pr"><span class="p">169</span></div></li>
+</ul>
+<h3 id="sandwich">Surdeig sandwich</h3>
+<ul>
+<li><div class="n"><b>Cheesy Chicken 🌶</b></div><p>Krydret kylling, ost, chilli majones, oregano mix og rømmedressing.</p><div class="pr"><span class="p">169</span></div></li>
+<li><div class="n"><b>Cheesy Veggie 🌱</b></div><p>Ost, spinat, avokado, pesto og aioli.</p><div class="pr"><span class="p">169</span></div></li>
+<li><div class="n"><b>Cheesy Piggy</b></div><p>Ost, skinke og sennep.</p><div class="pr"><span class="p">149</span></div></li>
+</ul>
+<h3 id="wraps">Wraps</h3>
+<ul>
+<li><div class="n"><b>Kylling &amp; Spinat Wrap 🌶</b></div><p>Kylling, spinat, chilli ost, avokado og mango curry.</p><div class="pr"><span class="p">174</span></div></li>
+</ul>
+<h3 id="kaffe">Iskaffe</h3>
+<ul>
+<li><div class="n"><b>Iskaffe</b></div><div class="pr"><span class="p">56</span></div></li>
+<li><div class="n"><b>Is Mocca</b></div><div class="pr"><span class="p">61</span></div></li>
+<li><div class="n"><b>Is Americano</b></div><div class="pr"><span class="p">39</span></div></li>
+</ul>
+
+ <p class="wolt2" style="margin-top:34px"><a class="btn" href="https://wolt.com/nb/nor/oslo/restaurant/refresh-vulkan" rel="noopener">Bestill på Wolt</a></p>
+</section>
+<section id="finn-oss">
+ <h2>Finn oss</h2>
+ <div class="info">
+  <div class="card">
+   <h3>Åpningstider</h3>
+   <ul class="hrs" id="hrs">
+    <li data-d="1"><span>Mandag</span><span>Stengt</span></li>
+    <li data-d="2"><span>Tirsdag</span><span>10:15–19:30</span></li>
+    <li data-d="3"><span>Onsdag</span><span>10:15–19:30</span></li>
+    <li data-d="4"><span>Torsdag</span><span>10:15–15:30</span></li>
+    <li data-d="5"><span>Fredag</span><span>10:15–19:30</span></li>
+    <li data-d="6"><span>Lørdag</span><span>10:15–19:30</span></li>
+    <li data-d="0"><span>Søndag</span><span>10:15–17:30</span></li>
+   </ul>
+   <p class="note">Tidene er hentet fra Wolt.</p>
+  </div>
+  <div class="card">
+   <h3>Adresse</h3>
+   <p style="font-size:22px;font-weight:700">Mathallen Oslo, Vulkan 5<br>0178 Oslo</p>
+   <p style="margin-top:20px"><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Vulkan+5+0178+Oslo" rel="noopener">Vis på kart</a></p>
+  </div>
+ </div>
+</section>
+</main>
+<footer>Refresh Mathallen (Raw Mango AS) · Vulkan 5, 0178 Oslo</footer>
+<div class="fab"><a class="btn" href="https://wolt.com/nb/nor/oslo/restaurant/refresh-vulkan" rel="noopener">Bestill på Wolt</a></div>
+<script>
+(function(){
+ var H={1:null,2:[615,1170],3:[615,1170],4:[615,930],5:[615,1170],6:[615,1170],0:[615,1050]};
+ var p=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Oslo',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());
+ var g=function(t){return p.filter(function(x){return x.type===t})[0].value};
+ var map={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6};
+ var d=map[g('weekday')],m=(+g('hour')%24)*60+(+g('minute'));
+ var open=!!(H[d]&&m>=H[d][0]&&m<=H[d][1]);
+ document.getElementById('dot').className='dot'+(open?' on':'');
+ document.getElementById('st').textContent=open?'Åpent nå':'Stengt nå';
+ var li=document.querySelector('#hrs li[data-d="'+d+'"]');if(li)li.className='today';
+})();
+</script>
+</body>
+</html>
