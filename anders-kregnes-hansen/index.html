@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Anders Kregnes Hansen – eufonium</title>
+<meta name="description" content="Anders Kregnes Hansen, eufonium, Oslo.">
+<style>
+:root{--bg:#14110f;--fg:#f4ede1;--mut:#c9bfae;--ac:#d9a441;--line:#3a332b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.6 Georgia,'Times New Roman',serif}
+.demo{background:var(--ac);color:#14110f;text-align:center;font:700 13px/1 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:9px}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header.hero{padding:clamp(64px,12vw,150px) 0 clamp(48px,8vw,90px);border-bottom:1px solid var(--line)}
+.kick{font:600 14px/1 system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--ac);margin:0 0 22px}
+h1{font-weight:400;font-size:clamp(46px,9.5vw,118px);line-height:.98;margin:0 0 30px;letter-spacing:-.02em}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 26px;border:1px solid var(--fg);border-radius:999px;text-decoration:none;font:600 16px system-ui,sans-serif}
+.btn.p{background:var(--ac);border-color:var(--ac);color:#14110f}
+section{padding:clamp(48px,7vw,84px) 0;border-bottom:1px solid var(--line)}
+h2{font:600 14px/1 system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--ac);margin:0 0 28px}
+.lead{font-size:clamp(22px,3.2vw,34px);line-height:1.35;max-width:22em;margin:0}
+.ph{color:var(--mut);font-style:italic;max-width:36em}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.rel{text-decoration:none;display:block}.rel img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;display:block;margin-bottom:10px}
+.rel b{display:block;font-weight:600;font-size:16px;line-height:1.3}.rel span{color:var(--mut);font:14px system-ui,sans-serif}
+.rel:hover b{color:var(--ac)}
+@media(max-width:700px){.grid{grid-template-columns:repeat(2,1fr);gap:16px}body{font-size:17px}}
+.gig{display:grid;grid-template-columns:90px 1fr;gap:6px 18px;padding:18px 0;border-top:1px solid var(--line)}
+.gig-date b{font-size:34px;line-height:1;display:block}.gig-date span{color:var(--mut);font:14px system-ui,sans-serif}
+.gig-where b{display:block}.gig-where span,.gig-where small{color:var(--mut);font:15px system-ui,sans-serif;display:block}
+.gig-act{grid-column:1/-1;display:flex;gap:10px;flex-wrap:wrap}
+.gig-act a,.gig-act button{min-height:44px;padding:0 16px;border:1px solid var(--line);background:none;color:var(--fg);border-radius:999px;font:600 14px system-ui,sans-serif;display:inline-flex;align-items:center;text-decoration:none;cursor:pointer}
+.gig-hidden{display:none}.gig-near{outline:1px solid var(--ac);padding-left:10px}
+#gigEmpty{color:var(--mut);margin:0}
+.demo-note{margin-top:22px;border:1px dashed var(--ac);padding:14px 16px;font:15px/1.5 system-ui,sans-serif;color:var(--mut);max-width:40em}
+.demo-note b{color:var(--fg)}
+footer{padding:36px 0 56px;color:var(--mut);font:14px system-ui,sans-serif}
+.mail{font-size:clamp(22px,4vw,40px);word-break:break-all}
+</style></head><body>
+<div class="demo">Demo</div>
+<header class="hero"><div class="wrap">
+<p class="kick">Eufonium · Oslo</p>
+<h1>Anders Kregnes Hansen</h1>
+<div class="btns"><a class="btn p" href="https://music.apple.com/no/artist/anders-kregnes-hansen/328233454" target="_blank" rel="noopener">Lytt</a><a class="btn" href="#booking">Booking</a></div>
+</div></header>
+<section id="konserter" data-lang="no"><div class="wrap">
+<h2>Konserter</h2>
+<div id="gigList"></div><p id="gigEmpty" hidden>Ingen kommende konserter akkurat nå.</p>
+<div class="demo-note"><b>Slik funker konsertlista:</b> du fyller inn én rad per konsert i et regneark (dato, sted, billettlenke), og siden oppdaterer seg selv. Gamle konserter skjules automatisk.</div>
+</div></section>
+<section id="bio"><div class="wrap"><h2>Om</h2>
+<p class="lead">Eufonium. Seks utgivelser siden 2010.</p>
+<p class="ph">Her kan du skrive om deg selv med dine egne ord, og legge inn et bilde av deg.</p></div></section>
+<section id="utgivelser"><div class="wrap"><h2>Utgivelser</h2><div class="grid"><a class="rel" href="https://music.apple.com/no/album/vegom/1833034596" target="_blank" rel="noopener"><img src="img/c3.jpg" alt="Cover: Vegom" loading="lazy" width="600" height="600"><b>Vegom</b><span>2025</span></a><a class="rel" href="https://music.apple.com/no/album/nordhagen-baut-musikk-for-eufonium/1743295101" target="_blank" rel="noopener"><img src="img/c6.jpg" alt="Cover: Nordhagen: Baut - Musikk for eufonium" loading="lazy" width="600" height="600"><b>Nordhagen: Baut - Musikk for eufonium</b><span>2024</span></a><a class="rel" href="https://music.apple.com/no/album/three-miniatures-for-tap-dance-and-percussion-single/1684609080" target="_blank" rel="noopener"><img src="img/c5.jpg" alt="Cover: Three Miniatures for Tap Dance and Percussion - Single" loading="lazy" width="600" height="600"><b>Three Miniatures for Tap Dance and Percussion</b><span>2023</span></a><a class="rel" href="https://music.apple.com/no/album/klangen-fra-de-dype-skoger/1502646704" target="_blank" rel="noopener"><img src="img/c2.jpg" alt="Cover: Klangen fra de dype skoger" loading="lazy" width="600" height="600"><b>Klangen fra de dype skoger</b><span>2020</span></a><a class="rel" href="https://music.apple.com/no/album/good-vibes-in-bad-times-ep/1545422980" target="_blank" rel="noopener"><img src="img/c4.jpg" alt="Cover: Good Vibes in Bad Times - EP" loading="lazy" width="600" height="600"><b>Good Vibes in Bad Times (EP)</b><span>2020</span></a><a class="rel" href="https://music.apple.com/no/album/suite-for-a-distant-present-time/376897148" target="_blank" rel="noopener"><img src="img/c1.jpg" alt="Cover: Suite for a Distant Present Time" loading="lazy" width="600" height="600"><b>Suite for a Distant Present Time</b><span>2010</span></a></div></div></section>
+<section id="booking"><div class="wrap"><h2>Booking</h2>
+<p class="lead">Vil du booke eller snakke om et prosjekt?</p>
+<p><a class="mail" href="mailto:anders.kregnes.hansen@gmail.com">anders.kregnes.hansen@gmail.com</a></p>
+<div class="btns"><a class="btn" href="https://music.apple.com/no/artist/anders-kregnes-hansen/328233454" target="_blank" rel="noopener">Apple Music</a></div>
+</div></section>
+<footer><div class="wrap">© Anders Kregnes Hansen</div></footer>
+<script src="konserter.js"></script>
+</body></html>
