@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Elise Sløgedal – vokalist og låtskriver</title>
+<meta name="description" content="Elise Sløgedal, vokalist og låtskriver, Oslo. Debutalbumet Familiar Thoughts (2026).">
+<style>
+:root{--bg:#0d0b0c;--fg:#f6efe9;--mut:#cdbfb6;--ac:#ff7a59;--line:#352c2c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.6 'Helvetica Neue',Arial,sans-serif}
+.demo{background:var(--ac);color:#0d0b0c;text-align:center;font:700 13px/1 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:9px}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.hero{position:relative;min-height:min(86vh,760px);display:flex;align-items:flex-end;background:#000 url(img/hero-full.jpg) 62% 30%/cover no-repeat;border-bottom:1px solid var(--line)}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.92) 0%,rgba(0,0,0,.8) 40%,rgba(0,0,0,0) 66%),linear-gradient(0deg,rgba(0,0,0,.85) 0%,rgba(0,0,0,0) 45%)}
+.hero .wrap{position:relative;width:100%;padding-bottom:clamp(36px,7vw,80px)}
+.kick{font:700 20px/1.2 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#ffb199;margin:0 0 18px}
+h1{font-weight:800;font-size:clamp(48px,9vw,112px);line-height:.95;margin:0;letter-spacing:-.03em;max-width:5.6em}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 28px;border:2px solid var(--fg);border-radius:999px;text-decoration:none;font:700 17px system-ui,sans-serif;background:rgba(0,0,0,.35)}
+.btn.p{background:var(--ac);border-color:var(--ac);color:#0d0b0c}
+section{padding:clamp(48px,7vw,84px) 0;border-bottom:1px solid var(--line)}
+h2{font:700 16px/1 system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--ac);margin:0 0 28px}
+.lead{font-weight:700;font-size:clamp(26px,4vw,46px);line-height:1.2;max-width:20em;margin:0 0 20px;letter-spacing:-.01em}
+.src{color:var(--mut);font:14px system-ui,sans-serif;margin:0}
+.ph{color:var(--mut);max-width:36em;margin:0 0 14px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.rel{text-decoration:none;display:block}.rel img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;display:block;margin-bottom:10px}
+.rel b{display:block;font-weight:700;font-size:16px;line-height:1.3}.rel span{color:var(--mut);font:14px system-ui,sans-serif}
+.rel:hover b{color:var(--ac)}
+@media(max-width:700px){.grid{grid-template-columns:repeat(2,1fr);gap:16px}body{font-size:17px}}
+@media(max-width:900px){.hero{min-height:560px;background-position:72% 20%}.kick{letter-spacing:.06em;font-size:18px}.hero:before{background:linear-gradient(0deg,rgba(0,0,0,.95) 0%,rgba(0,0,0,.85) 50%,rgba(0,0,0,0) 80%)}}
+.gig{display:grid;grid-template-columns:90px 1fr;gap:6px 18px;padding:18px 0;border-top:1px solid var(--line)}
+.gig-date b{font-size:34px;line-height:1;display:block}.gig-date span{color:var(--mut);font:14px system-ui,sans-serif}
+.gig-where b{display:block}.gig-where span,.gig-where small{color:var(--mut);font:15px system-ui,sans-serif;display:block}
+.gig-act{grid-column:1/-1;display:flex;gap:10px;flex-wrap:wrap}
+.gig-act a,.gig-act button{min-height:44px;padding:0 16px;border:1px solid var(--line);background:none;color:var(--fg);border-radius:999px;font:600 14px system-ui,sans-serif;display:inline-flex;align-items:center;text-decoration:none;cursor:pointer}
+.gig-hidden{display:none}.gig-near{outline:1px solid var(--ac);padding-left:10px}
+#gigEmpty{color:var(--mut);margin:0}
+.demo-note{margin-top:22px;border:1px dashed var(--ac);padding:14px 16px;font:15px/1.5 system-ui,sans-serif;color:var(--mut);max-width:40em}
+.demo-note b{color:var(--fg)}
+footer{padding:36px 0 56px;color:var(--mut);font:14px system-ui,sans-serif}
+.mail{font-size:clamp(20px,4vw,38px);word-break:break-all;font-weight:700}
+</style></head><body>
+<div class="demo">Demo</div>
+<header class="hero"><div class="wrap">
+<p class="kick">Vokalist og låtskriver · Oslo</p>
+<h1>Elise Sløgedal</h1>
+<div class="btns"><a class="btn p" href="https://music.apple.com/no/album/familiar-thoughts/1880181470" target="_blank" rel="noopener">Lytt</a><a class="btn" href="#booking">Booking</a></div>
+</div></header>
+<section id="konserter" data-lang="no"><div class="wrap">
+<h2>Konserter</h2>
+<div id="gigList"></div><p id="gigEmpty" hidden>Ingen kommende konserter akkurat nå.</p>
+<div class="demo-note"><b>Slik funker konsertlista:</b> du fyller inn én rad per konsert i et regneark (dato, sted, billettlenke), og siden oppdaterer seg selv. Gamle konserter skjules automatisk.</div>
+</div></section>
+<section id="bio"><div class="wrap"><h2>Om</h2>
+<p class="lead">Elise Sløgedal er en vokalist og låtskriver som utforsker stemmen som instrument.</p>
+<p class="src">Fra Billetto, arrangørsiden for konserten hennes i Birkeland</p>
+<p class="ph" style="margin-top:22px">Her kan du skrive mer om deg selv med dine egne ord.</p></div></section>
+<section id="utgivelser"><div class="wrap"><h2>Utgivelser</h2><div class="grid">
+<a class="rel" href="https://music.apple.com/no/album/familiar-thoughts/1880181470" target="_blank" rel="noopener"><img src="img/c1.jpg" alt="Cover: Familiar Thoughts" loading="lazy" width="600" height="600"><b>Familiar Thoughts</b><span>Album · 2026</span></a>
+<a class="rel" href="https://music.apple.com/no/album/little-things-single/1872409802" target="_blank" rel="noopener"><img src="img/c7.jpg" alt="Cover: Little Things" loading="lazy" width="600" height="600"><b>Little Things</b><span>Singel · 2026</span></a>
+<a class="rel" href="https://music.apple.com/no/album/where-does-it-end-single/1867472263" target="_blank" rel="noopener"><img src="img/c6.jpg" alt="Cover: Where Does It End?" loading="lazy" width="600" height="600"><b>Where Does It End?</b><span>Singel · 2026</span></a>
+<a class="rel" href="https://music.apple.com/no/album/alienated-single/1851334819" target="_blank" rel="noopener"><img src="img/c2.jpg" alt="Cover: Alienated" loading="lazy" width="600" height="600"><b>Alienated</b><span>Singel · 2025</span></a>
+<a class="rel" href="https://music.apple.com/no/album/autofil-feat-elise-sl%C3%B8gedal-single/1744002798" target="_blank" rel="noopener"><img src="img/c3.jpg" alt="Cover: Autofil" loading="lazy" width="600" height="600"><b>Autofil (feat. Elise Sløgedal)</b><span>Singel · 2024</span></a>
+<a class="rel" href="https://music.apple.com/no/album/while-you-wait-ep/1706269646" target="_blank" rel="noopener"><img src="img/c5.jpg" alt="Cover: While You Wait" loading="lazy" width="600" height="600"><b>While You Wait</b><span>EP · 2023</span></a>
+</div></div></section>
+<section id="booking"><div class="wrap"><h2>Booking</h2>
+<p class="lead">Vil du booke eller snakke om et prosjekt?</p>
+<p><a class="mail" href="mailto:elises_99@hotmail.com">elises_99@hotmail.com</a></p>
+<div class="btns"><a class="btn" href="https://www.instagram.com/eliseslogedal/" target="_blank" rel="noopener">Instagram</a><a class="btn" href="https://music.apple.com/no/artist/elise-sl%C3%B8gedal/1706146150" target="_blank" rel="noopener">Apple Music</a></div>
+</div></section>
+<footer><div class="wrap">© Elise Sløgedal · Foto: Johannes Rønning</div></footer>
+<script src="konserter.js"></script>
+</body></html>
