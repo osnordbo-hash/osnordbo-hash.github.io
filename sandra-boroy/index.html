@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Sandra Borøy – vokalist og låtskriver</title>
+<meta name="description" content="Sandra Borøy, vokalist og låtskriver, Oslo. Albumet Mildt skyv dytter (2026).">
+<style>
+:root{--bg:#0f1720;--bg2:#15202c;--fg:#f7efe6;--mut:#c6cfd9;--ac:#e8a062;--blue:#8fb0d4;--line:#2b3a4a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.6 Georgia,'Times New Roman',serif}
+.demo{background:var(--ac);color:#0f1720;text-align:center;font:700 13px/1 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:9px}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.hero{border-bottom:1px solid var(--line);background:linear-gradient(120deg,#0f1720 0%,#17283a 100%)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,5vw,64px);align-items:center;padding-top:clamp(32px,6vw,72px);padding-bottom:clamp(32px,6vw,72px)}
+.kick{font:700 18px/1.2 system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--ac);margin:0 0 18px}
+h1{font-weight:700;font-size:clamp(52px,9vw,116px);line-height:.95;margin:0;letter-spacing:-.025em}
+.portrait{margin:0;justify-self:end;width:100%;max-width:520px}
+.portrait img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 30%;border-radius:4px;box-shadow:0 0 0 1px var(--line)}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 28px;border:2px solid var(--fg);border-radius:999px;text-decoration:none;font:700 19px system-ui,sans-serif}
+.btn.p{background:var(--ac);border-color:var(--ac);color:#0f1720}
+section{padding:clamp(48px,7vw,84px) 0;border-bottom:1px solid var(--line)}
+h2{font:700 16px/1 system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--ac);margin:0 0 28px}
+.lead{font-weight:400;font-style:normal;font-size:clamp(24px,3.6vw,40px);line-height:1.25;max-width:22em;margin:0 0 16px}
+.src{color:var(--mut);font:15px system-ui,sans-serif;margin:0 0 30px}
+.quote2{max-width:34em;color:var(--fg);margin:0 0 10px}
+.ph{color:var(--mut);max-width:36em;margin:22px 0 0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.rel{text-decoration:none;display:block}.rel img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;display:block;margin-bottom:10px;box-shadow:0 0 0 1px var(--line)}
+.rel b{display:block;font-weight:700;font-size:17px;line-height:1.3}.rel span{color:var(--mut);font:14px system-ui,sans-serif}
+.rel:hover b{color:var(--ac)}
+.player iframe{width:100%;border:0;border-radius:12px;display:block}
+@media(max-width:700px){.grid{grid-template-columns:repeat(2,1fr);gap:16px}body{font-size:17px}}
+@media(max-width:800px){.hero .wrap{grid-template-columns:1fr}.portrait{order:-1;justify-self:center;max-width:420px}h1{font-size:clamp(48px,14vw,84px)}}
+.gig{display:grid;grid-template-columns:90px 1fr;gap:6px 18px;padding:18px 0;border-top:1px solid var(--line)}
+.gig-date b{font-size:34px;line-height:1;display:block}.gig-date span{color:var(--mut);font:14px system-ui,sans-serif}
+.gig-where b{display:block}.gig-where span,.gig-where small{color:var(--mut);font:15px system-ui,sans-serif;display:block}
+.gig-act{grid-column:1/-1;display:flex;gap:10px;flex-wrap:wrap}
+.gig-act a,.gig-act button{min-height:44px;padding:0 16px;border:1px solid var(--line);background:none;color:var(--fg);border-radius:999px;font:600 14px system-ui,sans-serif;display:inline-flex;align-items:center;text-decoration:none;cursor:pointer}
+.gig-hidden{display:none}.gig-near{outline:1px solid var(--ac);padding-left:10px}
+#gigEmpty{color:var(--mut);margin:0}
+.demo-note{margin-top:22px;border:1px dashed var(--ac);padding:14px 16px;font:15px/1.5 system-ui,sans-serif;color:var(--mut);max-width:40em}
+.demo-note b{color:var(--fg)}
+footer{padding:36px 0 56px;color:var(--mut);font:14px system-ui,sans-serif}
+.mail{font-size:clamp(20px,4vw,36px);word-break:break-all;font-weight:700}
+</style></head><body>
+<div class="demo">Demo</div>
+<header class="hero"><div class="wrap">
+<div>
+<p class="kick">Vokalist og låtskriver · Oslo</p>
+<h1>Sandra Borøy</h1>
+<div class="btns"><a class="btn p" href="#lytt">Lytt</a><a class="btn" href="#booking">Booking</a></div>
+</div>
+<figure class="portrait"><img src="img/hero.jpg" alt="Portrett av Sandra Borøy" width="640" height="640"></figure>
+</div></header>
+<section id="konserter" data-lang="no"><div class="wrap">
+<h2>Konserter</h2>
+<div id="gigList"></div><p id="gigEmpty" hidden>Ingen kommende konserter akkurat nå.</p>
+<div class="demo-note"><b>Slik funker konsertlista:</b> du fyller inn én rad per konsert i et regneark (dato, sted, billettlenke), og siden oppdaterer seg selv. Gamle konserter skjules automatisk.</div>
+</div></section>
+<section id="lytt"><div class="wrap"><h2>Lytt</h2>
+<div class="player"><iframe src="https://open.spotify.com/embed/artist/3PMs0TYjRijyxFGptrv9r3" height="352" allow="encrypted-media; clipboard-write; fullscreen" loading="lazy" title="Sandra Borøy på Spotify"></iframe></div>
+<p class="src" style="margin-top:14px"><a href="https://open.spotify.com/artist/3PMs0TYjRijyxFGptrv9r3" target="_blank" rel="noopener">Åpne i Spotify</a></p>
+</div></section>
+<section id="bio"><div class="wrap"><h2>Om</h2>
+<p class="lead">«The beautiful songs she creates with her group are timeless human expressions that feel as ancient as they are modern.»</p>
+<p class="src">Jakob Baekgaard, allaboutjazz (2016), slik det står på Sandras Spotify-profil</p>
+<p class="quote2">«This album is a profound statement of individuality and complete disregard of fads and fashions, simply putting on the table an honest package of compositions, lyrics and heartfelt execution (...) This is an amazing debut album, especially so in the vocal department. With such talent and determination God only knows what these young musicians can achieve eventually.»</p>
+<p class="src">Adam Baruch (2016), slik det står på Sandras Spotify-profil</p>
+<p class="ph">Her kan du skrive om deg selv med dine egne ord.</p></div></section>
+<section id="utgivelser"><div class="wrap"><h2>Utgivelser</h2><div class="grid">
+<a class="rel" href="https://music.apple.com/no/album/mildt-skyv-dytter/6811910548" target="_blank" rel="noopener"><img src="img/c0.jpg" alt="Cover: Mildt skyv dytter" loading="lazy" width="600" height="600"><b>Mildt skyv dytter</b><span>Album · 2026</span></a>
+<a class="rel" href="https://music.apple.com/no/album/h%C3%B8ylytt-dvale-single/1893351130" target="_blank" rel="noopener"><img src="img/c2.jpg" alt="Cover: Høylytt dvale" loading="lazy" width="600" height="600"><b>Høylytt dvale</b><span>Singel · 2026</span></a>
+<a class="rel" href="https://music.apple.com/no/album/kr%C3%A5ket%C3%A6r-single/1884576141" target="_blank" rel="noopener"><img src="img/c3.jpg" alt="Cover: Kråketær" loading="lazy" width="600" height="600"><b>Kråketær</b><span>Singel · 2026</span></a>
+<a class="rel" href="https://music.apple.com/no/album/paralleller/1609287811" target="_blank" rel="noopener"><img src="img/c4.jpg" alt="Cover: Paralleller" loading="lazy" width="600" height="600"><b>Paralleller</b><span>Album · 2022</span></a>
+<a class="rel" href="https://music.apple.com/no/album/havneby-single/1629881145" target="_blank" rel="noopener"><img src="img/c6.jpg" alt="Cover: Havneby" loading="lazy" width="600" height="600"><b>Havneby</b><span>Singel · 2022</span></a>
+<a class="rel" href="https://music.apple.com/no/album/sus-feat-jonas-dyrstad-valberg-guttorm-strande-syrrist/1145504152" target="_blank" rel="noopener"><img src="img/c9.jpg" alt="Cover: Sus" loading="lazy" width="600" height="600"><b>Sus</b><span>Album · 2016</span></a>
+</div></div></section>
+<section id="booking"><div class="wrap"><h2>Booking</h2>
+<p class="lead">Vil du booke eller snakke om et prosjekt?</p>
+<p><a class="mail" href="mailto:sandraboroy@gmail.com">sandraboroy@gmail.com</a></p>
+<div class="btns"><a class="btn" href="https://open.spotify.com/artist/3PMs0TYjRijyxFGptrv9r3" target="_blank" rel="noopener">Spotify</a><a class="btn" href="https://instagram.com/sandraboroysus" target="_blank" rel="noopener">Instagram</a><a class="btn" href="https://facebook.com/sandraboroysus" target="_blank" rel="noopener">Facebook</a></div>
+</div></section>
+<footer><div class="wrap">© Sandra Borøy</div></footer>
+<script src="konserter.js"></script>
+</body></html>
